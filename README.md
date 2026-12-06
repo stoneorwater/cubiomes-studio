@@ -1,13 +1,15 @@
 # Cubiomes Studio
 
+<p align="center">
+  <strong>简体中文</strong> · <a href="README.en.md">English</a>
+</p>
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-34d399.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/stoneorwater/cubiomes-studio?color=38bdf8)](https://github.com/stoneorwater/cubiomes-studio/releases)
 [![Minecraft Java](https://img.shields.io/badge/Minecraft%20Java-Beta%201.7.3%20%E2%80%93%2026.1.2-a78bfa.svg)](profiles/)
 [![Build](https://img.shields.io/github/actions/workflow/status/stoneorwater/cubiomes-studio/ci.yml?label=Windows%20CI)](https://github.com/stoneorwater/cubiomes-studio/actions)
 
 **Cubiomes Studio** 是一款现代化的离线 Minecraft Java 版种子地图查看器与高速寻种工具。基于 [Cubitect/cubiomes](https://github.com/Cubitect/cubiomes) 核心，采用 **Rust + C/AVX2** 多线程计算引擎与 **WebGL2** 立体浮雕地图渲染，前端、引擎与全部 **44 个版本配置** 打包为一个约 **4 MB** 的 Windows 单文件绿色版 EXE，解压即用。
-
-> **English** — An offline Minecraft: Java Edition seed map viewer & high-speed seed finder supporting **37 versions (Beta 1.7.3 – 26.1.2) / 44 profiles** including 7 Large Biomes presets, built with Rust + C/AVX2 + WebGL2 and shipped as a ~4 MB portable Windows executable.
 
 ---
 
