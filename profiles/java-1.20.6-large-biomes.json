@@ -1,0 +1,12 @@
+{
+  "profileId": "java-1.20.6-large-biomes",
+  "javaVersion": "1.20.6",
+  "adapter": "cubiomes-modern",
+  "upstreamVersion": "1.20.6",
+  "upstreamSha": "e61f90580cbdd883214a8054670dacae655e59c0",
+  "presetId": "minecraft:large_biomes",
+  "packs": [
+    "minecraft:vanilla"
+  ],
+  "proof": "upstreamCompared"
+}

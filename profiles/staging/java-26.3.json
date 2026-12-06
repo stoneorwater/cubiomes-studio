@@ -1,0 +1,17 @@
+{
+  "profileId": "java-26.3",
+  "javaVersion": "26.3",
+  "presetId": "minecraft:normal",
+  "enabled": false,
+  "proof": "unverified",
+  "verifiedFeatures": [],
+  "officialServerSha1": "33680f5f2ac32864d6d7cf5e56a705fdb3e05f4c",
+  "metadataUrl": "https://piston-meta.mojang.com/v1/packages/1b9e8c024b5f63994b6fe842d1adec0ea25bc264/26.3.json",
+  "knownDifferences": [
+    "minecraft:sulfur_caves",
+    "minecraft:dappled_forest",
+    "minecraft:abandoned_camp",
+    "changed End biome source"
+  ],
+  "audit": "fixtures/version-audit.json"
+}

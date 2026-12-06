@@ -1,0 +1,20 @@
+{
+  "version": "1.21.4",
+  "seed": "0",
+  "dimension": "minecraft:overworld",
+  "space": "quart",
+  "points": [
+    {
+      "x": -2940,
+      "y": 80,
+      "z": -5760,
+      "expected": 175
+    },
+    {
+      "x": -2936,
+      "y": 80,
+      "z": -5760,
+      "expected": 186
+    }
+  ]
+}

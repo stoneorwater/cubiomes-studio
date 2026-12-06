@@ -1,0 +1,12 @@
+{
+  "profileId": "java-b1.8.1",
+  "javaVersion": "b1.8.1",
+  "adapter": "cubiomes-legacy",
+  "upstreamVersion": "Beta 1.8",
+  "upstreamSha": "e61f90580cbdd883214a8054670dacae655e59c0",
+  "presetId": "minecraft:normal",
+  "packs": [
+    "minecraft:vanilla"
+  ],
+  "proof": "experimental"
+}

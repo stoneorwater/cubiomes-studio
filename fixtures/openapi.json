@@ -1,0 +1,2602 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Cubiomes Studio 回环 API",
+    "version": "1.1.0"
+  },
+  "servers": [
+    {
+      "url": "/v1"
+    }
+  ],
+  "security": [
+    {
+      "bearer": []
+    }
+  ],
+  "paths": {
+    "/meta": {
+      "get": {
+        "operationId": "meta",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Meta"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "统一失败体",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/profiles/{profileId}": {
+      "get": {
+        "operationId": "profile",
+        "parameters": [
+          {
+            "name": "profileId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Profile"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "统一失败体",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/worlds": {
+      "post": {
+        "operationId": "createWorld",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/WorldRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/World"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "统一失败体",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/worlds/{worldId}": {
+      "delete": {
+        "operationId": "deleteWorld",
+        "parameters": [
+          {
+            "name": "worldId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Success"
+          },
+          "default": {
+            "description": "统一失败体",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/worlds/{worldId}/spawn": {
+      "get": {
+        "operationId": "spawn",
+        "parameters": [
+          {
+            "name": "worldId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Spawn"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "统一失败体",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/worlds/{worldId}/samples": {
+      "post": {
+        "operationId": "samples",
+        "parameters": [
+          {
+            "name": "worldId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SampleRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Samples"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "统一失败体",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/worlds/{worldId}/structures": {
+      "get": {
+        "operationId": "structures",
+        "parameters": [
+          {
+            "name": "worldId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "minX",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "minZ",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "maxX",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "maxZ",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "types",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Comma-separated structure IDs"
+            }
+          },
+          {
+            "name": "stage",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "$ref": "#/components/schemas/Stage"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000,
+              "default": 100
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Structures"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "统一失败体",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/worlds/{worldId}/tiles/{layerId}/{lod}/{tx}/{tz}": {
+      "get": {
+        "operationId": "tile",
+        "parameters": [
+          {
+            "name": "worldId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "layerId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "$ref": "#/components/schemas/Layer"
+            }
+          },
+          {
+            "name": "lod",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 17
+            }
+          },
+          {
+            "name": "tx",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "tz",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "y",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "If-None-Match",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/octet-stream": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary",
+                  "description": "16-byte little-endian CBT1 header, 256×256 packed elements and optional LSB-first validity map."
+                }
+              }
+            },
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "ETag matched"
+          },
+          "default": {
+            "description": "统一失败体",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/jobs": {
+      "post": {
+        "operationId": "createJob",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/JobRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Job"
+                }
+              }
+            },
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "统一失败体",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "operationId": "listJobs",
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000,
+              "default": 100
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Jobs"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "统一失败体",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/jobs/{jobId}": {
+      "get": {
+        "operationId": "job",
+        "parameters": [
+          {
+            "name": "jobId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Job"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "统一失败体",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/jobs/{jobId}/actions": {
+      "post": {
+        "operationId": "action",
+        "parameters": [
+          {
+            "name": "jobId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Action"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Job"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "统一失败体",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/jobs/{jobId}/results": {
+      "get": {
+        "operationId": "results",
+        "parameters": [
+          {
+            "name": "jobId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "kind",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "match",
+                "unknown"
+              ],
+              "default": "match"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000,
+              "default": 100
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Results"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "统一失败体",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/jobs/{jobId}/events": {
+      "get": {
+        "operationId": "events",
+        "parameters": [
+          {
+            "name": "jobId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Last-Event-ID",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "$ref": "#/components/schemas/Count"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/event-stream": {
+                "schema": {
+                  "type": "string",
+                  "description": "state/progress: Job; results: ResultsEvent. Strictly increasing decimal IDs; 15 s heartbeat."
+                }
+              }
+            }
+          },
+          "410": {
+            "description": "Cursor expired",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "统一失败体",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/jobs/{jobId}/export": {
+      "get": {
+        "operationId": "export",
+        "parameters": [
+          {
+            "name": "jobId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "csv",
+                "ndjson"
+              ]
+            }
+          },
+          {
+            "name": "kind",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "match",
+                "unknown"
+              ],
+              "default": "match"
+            }
+          },
+          {
+            "name": "snapshotSeq",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "$ref": "#/components/schemas/Count"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/x-ndjson": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "headers": {
+              "Content-Disposition": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "统一失败体",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/worlds/{worldId}/region-export": {
+      "post": {
+        "operationId": "regionExport",
+        "parameters": [
+          {
+            "name": "worldId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegionExportRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RegionExport"
+                }
+              },
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "UTF-8 BOM CSV attachment"
+              }
+            }
+          },
+          "default": {
+            "description": "统一失败体",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "bearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    },
+    "schemas": {
+      "Seed": {
+        "type": "string",
+        "pattern": "^(0|[1-9][0-9]*|-[1-9][0-9]*)$",
+        "maxLength": 20,
+        "description": "Signed decimal int64, inclusive bounds −2^63 through 2^63−1."
+      },
+      "Count": {
+        "type": "string",
+        "pattern": "^(0|[1-9][0-9]*)$",
+        "maxLength": 20,
+        "description": "Nonnegative through 18446744073709551616 inclusive."
+      },
+      "Dimension": {
+        "type": "string",
+        "enum": [
+          "minecraft:overworld",
+          "minecraft:the_nether",
+          "minecraft:the_end"
+        ]
+      },
+      "Stage": {
+        "type": "string",
+        "enum": [
+          "candidate",
+          "biomeViable",
+          "terrainEstimate",
+          "vanillaStart"
+        ]
+      },
+      "Proof": {
+        "type": "string",
+        "enum": [
+          "estimate",
+          "experimental",
+          "upstreamCompared",
+          "vanillaCompared"
+        ]
+      },
+      "Layer": {
+        "type": "string",
+        "enum": [
+          "biome.block",
+          "biome.quart",
+          "climate.temperature",
+          "climate.humidity",
+          "climate.continentalness",
+          "climate.erosion",
+          "climate.depth",
+          "climate.weirdness",
+          "height.estimate"
+        ]
+      },
+      "Point": {
+        "type": "object",
+        "required": [
+          "x",
+          "y",
+          "z"
+        ],
+        "properties": {
+          "x": {
+            "type": "integer",
+            "minimum": -30000000,
+            "maximum": 29999999
+          },
+          "y": {
+            "type": "integer"
+          },
+          "z": {
+            "type": "integer",
+            "minimum": -30000000,
+            "maximum": 29999999
+          }
+        },
+        "additionalProperties": false
+      },
+      "Range": {
+        "type": "object",
+        "required": [
+          "first",
+          "last"
+        ],
+        "properties": {
+          "first": {
+            "$ref": "#/components/schemas/Seed"
+          },
+          "last": {
+            "$ref": "#/components/schemas/Seed"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProfileSummary": {
+        "type": "object",
+        "required": [
+          "profileId",
+          "javaVersion",
+          "presetId",
+          "packHash",
+          "verifiedFeatures"
+        ],
+        "properties": {
+          "profileId": {
+            "type": "string"
+          },
+          "javaVersion": {
+            "type": "string"
+          },
+          "presetId": {
+            "type": "string"
+          },
+          "packHash": {
+            "type": "string"
+          },
+          "verifiedFeatures": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "Meta": {
+        "type": "object",
+        "required": [
+          "apiMajor",
+          "engineBuild",
+          "upstreamSha",
+          "simdDetected",
+          "simdSelected",
+          "logicalCpus",
+          "schemas",
+          "profiles"
+        ],
+        "properties": {
+          "apiMajor": {
+            "const": 1
+          },
+          "engineBuild": {
+            "type": "string"
+          },
+          "upstreamSha": {
+            "type": "string"
+          },
+          "simdDetected": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "simdSelected": {
+            "type": "string"
+          },
+          "logicalCpus": {
+            "type": "integer"
+          },
+          "schemas": {
+            "type": "object",
+            "required": [
+              "filter",
+              "tile",
+              "event"
+            ],
+            "properties": {
+              "filter": {
+                "const": 1
+              },
+              "tile": {
+                "const": 1
+              },
+              "event": {
+                "const": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "profiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProfileSummary"
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "DimensionSpec": {
+        "type": "object",
+        "required": [
+          "id",
+          "minY",
+          "maxYExclusive",
+          "layers",
+          "structures",
+          "spawnProof"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/components/schemas/Dimension"
+          },
+          "minY": {
+            "type": "integer"
+          },
+          "maxYExclusive": {
+            "type": "integer"
+          },
+          "layers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "encoding",
+                "unit",
+                "proof"
+              ],
+              "properties": {
+                "id": {
+                  "$ref": "#/components/schemas/Layer"
+                },
+                "encoding": {
+                  "type": "string",
+                  "enum": [
+                    "u16",
+                    "i32",
+                    "f32"
+                  ]
+                },
+                "unit": {
+                  "type": "string"
+                },
+                "proof": {
+                  "$ref": "#/components/schemas/Proof"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "structures": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "stages",
+                "anchorKind",
+                "proof"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "stages": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Stage"
+                  }
+                },
+                "anchorKind": {
+                  "type": "string"
+                },
+                "proof": {
+                  "$ref": "#/components/schemas/Proof"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "spawnProof": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Proof"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "Profile": {
+        "type": "object",
+        "required": [
+          "profileId",
+          "javaVersion",
+          "presetId",
+          "packHash",
+          "rulesHash",
+          "dimensions",
+          "biomes",
+          "filterVersion"
+        ],
+        "properties": {
+          "profileId": {
+            "type": "string"
+          },
+          "javaVersion": {
+            "type": "string"
+          },
+          "presetId": {
+            "type": "string"
+          },
+          "packHash": {
+            "type": "string"
+          },
+          "rulesHash": {
+            "type": "string"
+          },
+          "dimensions": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DimensionSpec"
+            }
+          },
+          "biomes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "index",
+                "id",
+                "colorRgb"
+              ],
+              "properties": {
+                "index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 65534
+                },
+                "id": {
+                  "type": "string"
+                },
+                "colorRgb": {
+                  "type": "string",
+                  "pattern": "^#[0-9A-Fa-f]{6}$"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "filterVersion": {
+            "const": 1
+          }
+        },
+        "additionalProperties": false
+      },
+      "WorldRequest": {
+        "type": "object",
+        "required": [
+          "requestId",
+          "profileId",
+          "seed",
+          "dimension"
+        ],
+        "properties": {
+          "requestId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "profileId": {
+            "type": "string"
+          },
+          "seed": {
+            "$ref": "#/components/schemas/Seed"
+          },
+          "dimension": {
+            "$ref": "#/components/schemas/Dimension"
+          }
+        },
+        "additionalProperties": false
+      },
+      "World": {
+        "type": "object",
+        "required": [
+          "worldId",
+          "profileId",
+          "rulesHash",
+          "seed",
+          "dimension"
+        ],
+        "properties": {
+          "worldId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "profileId": {
+            "type": "string"
+          },
+          "rulesHash": {
+            "type": "string"
+          },
+          "seed": {
+            "$ref": "#/components/schemas/Seed"
+          },
+          "dimension": {
+            "$ref": "#/components/schemas/Dimension"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Spawn": {
+        "type": "object",
+        "required": [
+          "x",
+          "z",
+          "y",
+          "method",
+          "proof"
+        ],
+        "properties": {
+          "x": {
+            "type": "integer",
+            "minimum": -30000000,
+            "maximum": 29999999
+          },
+          "z": {
+            "type": "integer",
+            "minimum": -30000000,
+            "maximum": 29999999
+          },
+          "y": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "method": {
+            "const": "estimate"
+          },
+          "proof": {
+            "$ref": "#/components/schemas/Proof"
+          }
+        },
+        "additionalProperties": false
+      },
+      "SampleRequest": {
+        "type": "object",
+        "required": [
+          "points",
+          "layers"
+        ],
+        "properties": {
+          "points": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Point"
+            },
+            "minItems": 1,
+            "maxItems": 256
+          },
+          "layers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Layer"
+            },
+            "minItems": 1,
+            "maxItems": 16
+          }
+        },
+        "additionalProperties": false
+      },
+      "Samples": {
+        "type": "object",
+        "required": [
+          "worldId",
+          "rows"
+        ],
+        "properties": {
+          "worldId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "rows": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "x",
+                "y",
+                "z",
+                "values"
+              ],
+              "properties": {
+                "x": {
+                  "type": "integer",
+                  "minimum": -30000000,
+                  "maximum": 29999999
+                },
+                "y": {
+                  "type": "integer"
+                },
+                "z": {
+                  "type": "integer",
+                  "minimum": -30000000,
+                  "maximum": 29999999
+                },
+                "values": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "anyOf": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "Structure": {
+        "type": "object",
+        "required": [
+          "key",
+          "type",
+          "dimension",
+          "x",
+          "z",
+          "y",
+          "anchorKind",
+          "stage",
+          "proof"
+        ],
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "dimension": {
+            "$ref": "#/components/schemas/Dimension"
+          },
+          "x": {
+            "type": "integer",
+            "minimum": -30000000,
+            "maximum": 29999999
+          },
+          "z": {
+            "type": "integer",
+            "minimum": -30000000,
+            "maximum": 29999999
+          },
+          "y": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "anchorKind": {
+            "type": "string"
+          },
+          "stage": {
+            "$ref": "#/components/schemas/Stage"
+          },
+          "proof": {
+            "$ref": "#/components/schemas/Proof"
+          },
+          "variant": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "ship, basement or giant for a matching structure, null for its ordinary form."
+          }
+        },
+        "additionalProperties": false
+      },
+      "Structures": {
+        "type": "object",
+        "required": [
+          "items",
+          "nextCursor"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Structure"
+            }
+          },
+          "nextCursor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "Anchor": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": [
+              "kind",
+              "x",
+              "z"
+            ],
+            "properties": {
+              "kind": {
+                "const": "point"
+              },
+              "x": {
+                "type": "integer",
+                "minimum": -30000000,
+                "maximum": 29999999
+              },
+              "z": {
+                "type": "integer",
+                "minimum": -30000000,
+                "maximum": 29999999
+              }
+            },
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "required": [
+              "kind",
+              "method"
+            ],
+            "properties": {
+              "kind": {
+                "const": "spawn"
+              },
+              "method": {
+                "const": "estimate"
+              }
+            },
+            "additionalProperties": false
+          }
+        ]
+      },
+      "ErrorBody": {
+        "type": "object",
+        "required": [
+          "code",
+          "message",
+          "field",
+          "retryable"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "enum": [
+              "MALFORMED",
+              "UNAUTHORIZED",
+              "ORIGIN_DENIED",
+              "NOT_FOUND",
+              "REQUEST_ID_CONFLICT",
+              "ENGINE_MISMATCH",
+              "STATE_CONFLICT",
+              "CURSOR_EXPIRED",
+              "REQUEST_TOO_LARGE",
+              "INVALID_ARGUMENT",
+              "UNSUPPORTED_FEATURE",
+              "BUSY",
+              "ENGINE_ERROR"
+            ]
+          },
+          "message": {
+            "type": "string"
+          },
+          "field": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "retryable": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Error": {
+        "type": "object",
+        "required": [
+          "error"
+        ],
+        "properties": {
+          "error": {
+            "$ref": "#/components/schemas/ErrorBody"
+          }
+        },
+        "additionalProperties": false
+      },
+      "All": {
+        "type": "object",
+        "required": [
+          "op",
+          "args"
+        ],
+        "properties": {
+          "op": {
+            "const": "all"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Expr"
+            },
+            "minItems": 1,
+            "maxItems": 64
+          }
+        },
+        "additionalProperties": false
+      },
+      "Any": {
+        "type": "object",
+        "required": [
+          "op",
+          "args"
+        ],
+        "properties": {
+          "op": {
+            "const": "any"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Expr"
+            },
+            "minItems": 1,
+            "maxItems": 64
+          }
+        },
+        "additionalProperties": false
+      },
+      "Not": {
+        "type": "object",
+        "required": [
+          "op",
+          "arg"
+        ],
+        "properties": {
+          "op": {
+            "const": "not"
+          },
+          "arg": {
+            "$ref": "#/components/schemas/Expr"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BiomeAt": {
+        "type": "object",
+        "required": [
+          "op",
+          "id",
+          "dimension",
+          "at",
+          "space",
+          "oneOf"
+        ],
+        "properties": {
+          "op": {
+            "const": "biomeAt"
+          },
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dimension": {
+            "$ref": "#/components/schemas/Dimension"
+          },
+          "at": {
+            "$ref": "#/components/schemas/Point"
+          },
+          "space": {
+            "type": "string",
+            "enum": [
+              "block",
+              "quart"
+            ]
+          },
+          "oneOf": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          }
+        },
+        "additionalProperties": false
+      },
+      "BiomeInArea": {
+        "type": "object",
+        "required": [
+          "op",
+          "id",
+          "dimension",
+          "center",
+          "radius",
+          "y",
+          "oneOf"
+        ],
+        "properties": {
+          "op": {
+            "const": "biomeInArea"
+          },
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dimension": {
+            "$ref": "#/components/schemas/Dimension"
+          },
+          "center": {
+            "$ref": "#/components/schemas/Anchor"
+          },
+          "radius": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4096
+          },
+          "y": {
+            "type": "integer"
+          },
+          "step": {
+            "type": "integer",
+            "minimum": 4,
+            "maximum": 64,
+            "default": 16
+          },
+          "space": {
+            "type": "string",
+            "enum": [
+              "block",
+              "quart"
+            ],
+            "default": "quart"
+          },
+          "oneOf": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          }
+        },
+        "additionalProperties": false
+      },
+      "StructureCount": {
+        "type": "object",
+        "required": [
+          "op",
+          "id",
+          "dimension",
+          "center",
+          "radius",
+          "types",
+          "min",
+          "stage"
+        ],
+        "properties": {
+          "op": {
+            "const": "structureCount"
+          },
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dimension": {
+            "$ref": "#/components/schemas/Dimension"
+          },
+          "center": {
+            "$ref": "#/components/schemas/Anchor"
+          },
+          "radius": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4096
+          },
+          "types": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "min": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 64
+          },
+          "stage": {
+            "$ref": "#/components/schemas/Stage"
+          }
+        },
+        "additionalProperties": false
+      },
+      "StructureCluster": {
+        "type": "object",
+        "required": [
+          "op",
+          "id",
+          "dimension",
+          "center",
+          "radius",
+          "type",
+          "count",
+          "maxPairDistance",
+          "stage"
+        ],
+        "properties": {
+          "op": {
+            "const": "structureCluster"
+          },
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dimension": {
+            "$ref": "#/components/schemas/Dimension"
+          },
+          "center": {
+            "$ref": "#/components/schemas/Anchor"
+          },
+          "radius": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4096
+          },
+          "type": {
+            "type": "string"
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 2,
+            "maximum": 8
+          },
+          "maxPairDistance": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 8192
+          },
+          "stage": {
+            "$ref": "#/components/schemas/Stage"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Expr": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/All"
+          },
+          {
+            "$ref": "#/components/schemas/Any"
+          },
+          {
+            "$ref": "#/components/schemas/Not"
+          },
+          {
+            "$ref": "#/components/schemas/BiomeAt"
+          },
+          {
+            "$ref": "#/components/schemas/BiomeInArea"
+          },
+          {
+            "$ref": "#/components/schemas/StructureCount"
+          },
+          {
+            "$ref": "#/components/schemas/StructureCluster"
+          }
+        ],
+        "description": "最多 64 个节点、深度 8。每个叶节点 id 唯一。"
+      },
+      "JobRequest": {
+        "type": "object",
+        "required": [
+          "requestId",
+          "profileId",
+          "filterVersion",
+          "filter"
+        ],
+        "properties": {
+          "requestId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "profileId": {
+            "type": "string"
+          },
+          "seedRange": {
+            "$ref": "#/components/schemas/Range",
+            "default": {
+              "first": "0",
+              "last": "65535"
+            }
+          },
+          "filterVersion": {
+            "const": 1
+          },
+          "filter": {
+            "$ref": "#/components/schemas/Expr"
+          },
+          "workers": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "上限为 meta.logicalCpus。"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Job": {
+        "type": "object",
+        "required": [
+          "jobId",
+          "profileId",
+          "rulesHash",
+          "engineBuild",
+          "state",
+          "seedRange",
+          "checked",
+          "total",
+          "matches",
+          "unknown",
+          "seedsPerSec",
+          "lastEventId",
+          "error"
+        ],
+        "properties": {
+          "jobId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "profileId": {
+            "type": "string"
+          },
+          "rulesHash": {
+            "type": "string"
+          },
+          "engineBuild": {
+            "type": "string"
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "queued",
+              "running",
+              "pausing",
+              "paused",
+              "cancelling",
+              "cancelled",
+              "completed",
+              "failed"
+            ]
+          },
+          "seedRange": {
+            "$ref": "#/components/schemas/Range"
+          },
+          "checked": {
+            "$ref": "#/components/schemas/Count"
+          },
+          "total": {
+            "$ref": "#/components/schemas/Count"
+          },
+          "matches": {
+            "$ref": "#/components/schemas/Count"
+          },
+          "unknown": {
+            "$ref": "#/components/schemas/Count"
+          },
+          "seedsPerSec": {
+            "type": "number"
+          },
+          "lastEventId": {
+            "$ref": "#/components/schemas/Count"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ErrorBody"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "Jobs": {
+        "type": "object",
+        "required": [
+          "items",
+          "nextCursor"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Job"
+            }
+          },
+          "nextCursor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "Action": {
+        "type": "object",
+        "required": [
+          "action"
+        ],
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "pause",
+              "resume",
+              "cancel"
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "Witness": {
+        "type": "object",
+        "required": [
+          "leafId",
+          "dimension",
+          "proof",
+          "stage",
+          "points",
+          "structures",
+          "reason"
+        ],
+        "properties": {
+          "leafId": {
+            "type": "string"
+          },
+          "dimension": {
+            "$ref": "#/components/schemas/Dimension"
+          },
+          "proof": {
+            "$ref": "#/components/schemas/Proof"
+          },
+          "stage": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Stage"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "points": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "x",
+                "y",
+                "z"
+              ],
+              "properties": {
+                "x": {
+                  "type": "integer",
+                  "minimum": -30000000,
+                  "maximum": 29999999
+                },
+                "y": {
+                  "anyOf": [
+                    {
+                      "type": "integer"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "z": {
+                  "type": "integer",
+                  "minimum": -30000000,
+                  "maximum": 29999999
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "structures": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Structure"
+            }
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "Result": {
+        "type": "object",
+        "required": [
+          "seq",
+          "seed",
+          "kind",
+          "profileId",
+          "rulesHash",
+          "witnesses"
+        ],
+        "properties": {
+          "seq": {
+            "$ref": "#/components/schemas/Count"
+          },
+          "seed": {
+            "$ref": "#/components/schemas/Seed"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "match",
+              "unknown"
+            ]
+          },
+          "profileId": {
+            "type": "string"
+          },
+          "rulesHash": {
+            "type": "string"
+          },
+          "witnesses": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Witness"
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "Results": {
+        "type": "object",
+        "required": [
+          "items",
+          "nextCursor",
+          "snapshotSeq"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Result"
+            }
+          },
+          "nextCursor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "snapshotSeq": {
+            "$ref": "#/components/schemas/Count"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ResultsEvent": {
+        "type": "object",
+        "required": [
+          "jobId",
+          "throughSeq",
+          "addedMatches",
+          "addedUnknown"
+        ],
+        "properties": {
+          "jobId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "throughSeq": {
+            "$ref": "#/components/schemas/Count"
+          },
+          "addedMatches": {
+            "$ref": "#/components/schemas/Count"
+          },
+          "addedUnknown": {
+            "$ref": "#/components/schemas/Count"
+          }
+        },
+        "additionalProperties": false
+      },
+      "RegionExportRequest": {
+        "type": "object",
+        "required": [
+          "minX",
+          "minZ",
+          "maxX",
+          "maxZ"
+        ],
+        "properties": {
+          "minX": {
+            "type": "integer",
+            "minimum": -30000000,
+            "maximum": 29999999
+          },
+          "minZ": {
+            "type": "integer",
+            "minimum": -30000000,
+            "maximum": 29999999
+          },
+          "maxX": {
+            "type": "integer",
+            "minimum": -29999999,
+            "maximum": 30000000
+          },
+          "maxZ": {
+            "type": "integer",
+            "minimum": -29999999,
+            "maximum": 30000000
+          },
+          "y": {
+            "type": "integer",
+            "default": 64
+          },
+          "step": {
+            "type": "integer",
+            "enum": [
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "default": 16
+          },
+          "includeBiomes": {
+            "type": "boolean",
+            "default": true
+          },
+          "includeBiomeGrid": {
+            "type": "boolean",
+            "default": false
+          },
+          "structureTypes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "structureStage": {
+            "$ref": "#/components/schemas/Stage",
+            "default": "biomeViable"
+          },
+          "format": {
+            "enum": [
+              "json",
+              "csv"
+            ],
+            "default": "json"
+          },
+          "includeHeightGrid": {
+            "type": "boolean",
+            "default": false,
+            "description": "Include up to 262144 surface heights in JSON. Overworld and End use height.estimate. The normal Nether's bedrock roof is Y=127."
+          }
+        },
+        "additionalProperties": false,
+        "description": "半开方块范围，每边 1–16384。按最小角起步，以 biome.block 采样。结构不支持请求阶段时使用该类型的最高可用阶段。"
+      },
+      "RegionExport": {
+        "type": "object",
+        "required": [
+          "worldId",
+          "seed",
+          "profileId",
+          "dimension",
+          "bounds",
+          "spawn",
+          "totalSamples",
+          "biomeStats",
+          "structures",
+          "biomeGrid"
+        ],
+        "properties": {
+          "worldId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "seed": {
+            "$ref": "#/components/schemas/Seed"
+          },
+          "profileId": {
+            "type": "string"
+          },
+          "dimension": {
+            "$ref": "#/components/schemas/Dimension"
+          },
+          "bounds": {
+            "type": "object",
+            "required": [
+              "minX",
+              "minZ",
+              "maxX",
+              "maxZ",
+              "y",
+              "step"
+            ],
+            "properties": {
+              "minX": {
+                "type": "integer",
+                "minimum": -30000000,
+                "maximum": 29999999
+              },
+              "minZ": {
+                "type": "integer",
+                "minimum": -30000000,
+                "maximum": 29999999
+              },
+              "maxX": {
+                "type": "integer",
+                "minimum": -29999999,
+                "maximum": 30000000
+              },
+              "maxZ": {
+                "type": "integer",
+                "minimum": -29999999,
+                "maximum": 30000000
+              },
+              "y": {
+                "type": "integer",
+                "default": 64
+              },
+              "step": {
+                "type": "integer",
+                "enum": [
+                  4,
+                  8,
+                  16,
+                  32,
+                  64
+                ],
+                "default": 16
+              }
+            },
+            "additionalProperties": false
+          },
+          "spawn": {
+            "anyOf": [
+              {
+                "type": "object",
+                "required": [
+                  "x",
+                  "y",
+                  "z"
+                ],
+                "properties": {
+                  "x": {
+                    "type": "integer"
+                  },
+                  "y": {
+                    "type": "null"
+                  },
+                  "z": {
+                    "type": "integer"
+                  }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "totalSamples": {
+            "type": "integer"
+          },
+          "biomeStats": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "index",
+                "id",
+                "colorRgb",
+                "samples",
+                "percent",
+                "sampleX",
+                "sampleZ"
+              ],
+              "properties": {
+                "index": {
+                  "type": "integer"
+                },
+                "id": {
+                  "type": "string"
+                },
+                "colorRgb": {
+                  "type": "string"
+                },
+                "samples": {
+                  "type": "integer"
+                },
+                "percent": {
+                  "type": "number"
+                },
+                "sampleX": {
+                  "type": "integer"
+                },
+                "sampleZ": {
+                  "type": "integer"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "structures": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "key",
+                "type",
+                "dimension",
+                "x",
+                "z",
+                "y",
+                "anchorKind",
+                "stage",
+                "proof",
+                "distanceFromCenter"
+              ],
+              "properties": {
+                "key": {
+                  "type": "string"
+                },
+                "type": {
+                  "type": "string"
+                },
+                "dimension": {
+                  "$ref": "#/components/schemas/Dimension"
+                },
+                "x": {
+                  "type": "integer",
+                  "minimum": -30000000,
+                  "maximum": 29999999
+                },
+                "z": {
+                  "type": "integer",
+                  "minimum": -30000000,
+                  "maximum": 29999999
+                },
+                "y": {
+                  "anyOf": [
+                    {
+                      "type": "integer"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "anchorKind": {
+                  "type": "string"
+                },
+                "stage": {
+                  "$ref": "#/components/schemas/Stage"
+                },
+                "proof": {
+                  "$ref": "#/components/schemas/Proof"
+                },
+                "distanceFromCenter": {
+                  "type": "number"
+                },
+                "variant": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "ship, basement or giant for a matching structure, null for its ordinary form."
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "biomeGrid": {
+            "anyOf": [
+              {
+                "type": "object",
+                "required": [
+                  "width",
+                  "height",
+                  "step",
+                  "indices"
+                ],
+                "properties": {
+                  "width": {
+                    "type": "integer"
+                  },
+                  "height": {
+                    "type": "integer"
+                  },
+                  "step": {
+                    "type": "integer",
+                    "enum": [
+                      4,
+                      8,
+                      16,
+                      32,
+                      64
+                    ],
+                    "default": 16
+                  },
+                  "indices": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 65535
+                    },
+                    "maxItems": 262144
+                  }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "heightGrid": {
+            "type": "object",
+            "required": [
+              "width",
+              "height",
+              "step",
+              "values"
+            ],
+            "properties": {
+              "width": {
+                "type": "integer"
+              },
+              "height": {
+                "type": "integer"
+              },
+              "step": {
+                "type": "integer",
+                "enum": [
+                  4,
+                  8,
+                  16,
+                  32,
+                  64
+                ]
+              },
+              "values": {
+                "type": "array",
+                "items": {
+                  "type": "number",
+                  "format": "float"
+                },
+                "maxItems": 262144
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "requestId": "c1ce92b0-a0cb-42e5-8334-20f5aa5731b2",
+  "profileId": "java-1.21.4",
+  "filterVersion": 1,
+  "filter": {
+    "op": "not",
+    "arg": {
+      "op": "biomeAt",
+      "id": "b",
+      "dimension": "minecraft:overworld",
+      "at": {
+        "x": -1,
+        "y": 64,
+        "z": 16
+      },
+      "space": "block",
+      "oneOf": [
+        "minecraft:the_end"
+      ]
+    }
+  },
+  "seedRange": {
+    "first": "-9223372036854775808",
+    "last": "-9223372036854775788"
+  },
+  "workers": 4
+}

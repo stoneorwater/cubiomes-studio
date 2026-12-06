@@ -1,0 +1,64 @@
+name: Release Portable Windows Build
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release-win64:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Setup Rust (x86_64-pc-windows-gnu)
+        uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: stable-x86_64-pc-windows-gnu
+
+      - name: Setup MinGW-w64 (UCRT)
+        uses: msys2/setup-msys2@v2
+        with:
+          msystem: UCRT64
+          update: false
+          install: mingw-w64-ucrt-x86_64-gcc
+
+      - name: Package portable Windows release
+        run: |
+          $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
+          .\scripts\package-release.ps1 -RebuildFrontend
+
+      - name: Verify portable bundle & integration
+        run: |
+          $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
+          python fixtures/check_integration.py
+          python fixtures/v5_portable.py
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            dist-release/CubiomesStudio-*-win64-portable.zip
+            dist-release/SHA256SUMS.txt

@@ -1,0 +1,828 @@
+{
+  "manifest": "https://piston-meta.mojang.com/mc/game/version_manifest_v2.json",
+  "latest": {
+    "release": "26.3",
+    "snapshot": "26.4-rc-1"
+  },
+  "upstreamHead": "e61f90580cbdd883214a8054670dacae655e59c0",
+  "versions": {
+    "1.20.6": {
+      "metadataUrl": "https://piston-meta.mojang.com/v1/packages/4fd5b27829bbdac55f4b31756eebef739d19eff6/1.20.6.json",
+      "metadataSha1": "4fd5b27829bbdac55f4b31756eebef739d19eff6",
+      "serverSha1": "145ff0858209bcfc164859ba735d4199aafa1eea",
+      "groupSha256": {
+        "parameters": "d91569b743a2d5e1b497209435def479b8780869ddde8a95636cb329173486f5",
+        "worldgen/structure_set": "6af6e96283fd7548541cb58c5c6316616638d0e3c81a576301d18e87b7703fbc",
+        "worldgen/structure": "482aaa84d99894d8da2de6d42a169ad35cb31379f7d0a1ed5153fb0d0e98ad17",
+        "tags/worldgen/biome/has_structure": "9d071fd38317dab71cb70f881591afe38bae007ba569996494b0387c60f89ef8",
+        "worldgen/noise": "d7ae3c50204913d411188a641af0be2ec64842664f883a1c0326ae918044ac37",
+        "worldgen/density_function": "791ab8be56f15fb89382ab156f93fe233aafaff30d031f78a377bc82ddd34c07",
+        "worldgen/world_preset": "b4734106c10ea51066eeb86bbadee5bfcb8a42acc7beb8786412324ee43236fe",
+        "worldgen/noise_settings": "c71988f14d7e79e2ed667745ab6ae9388e43dbaea52b09ac68c9314c69ee339b",
+        "dimension_type": "89313faffa7e4d2c82d0bfc6c80691b6342e1586f6e210a541aa1b0f8fc639e8"
+      },
+      "baseline": "1.20.6",
+      "changed": {
+        "parameters": [],
+        "worldgen/structure_set": [],
+        "worldgen/structure": [],
+        "tags/worldgen/biome/has_structure": [],
+        "worldgen/noise": [],
+        "worldgen/density_function": [],
+        "worldgen/world_preset": [],
+        "worldgen/noise_settings": [],
+        "dimension_type": []
+      }
+    },
+    "1.20.4": {
+      "metadataUrl": "https://piston-meta.mojang.com/v1/packages/5c5f879617ecfd9c4f8c993f6165131d67239c5b/1.20.4.json",
+      "metadataSha1": "5c5f879617ecfd9c4f8c993f6165131d67239c5b",
+      "serverSha1": "8dd1a28015f51b1803213892b50b7b4fc76e594d",
+      "groupSha256": {
+        "parameters": "d91569b743a2d5e1b497209435def479b8780869ddde8a95636cb329173486f5",
+        "worldgen/structure_set": "6af6e96283fd7548541cb58c5c6316616638d0e3c81a576301d18e87b7703fbc",
+        "worldgen/structure": "482aaa84d99894d8da2de6d42a169ad35cb31379f7d0a1ed5153fb0d0e98ad17",
+        "tags/worldgen/biome/has_structure": "9d071fd38317dab71cb70f881591afe38bae007ba569996494b0387c60f89ef8",
+        "worldgen/noise": "d7ae3c50204913d411188a641af0be2ec64842664f883a1c0326ae918044ac37",
+        "worldgen/density_function": "791ab8be56f15fb89382ab156f93fe233aafaff30d031f78a377bc82ddd34c07",
+        "worldgen/world_preset": "b4734106c10ea51066eeb86bbadee5bfcb8a42acc7beb8786412324ee43236fe",
+        "worldgen/noise_settings": "c71988f14d7e79e2ed667745ab6ae9388e43dbaea52b09ac68c9314c69ee339b",
+        "dimension_type": "21360fd161cee49e5367ada2e4e82a805eba27672d60bc305e4123b4d6e61467"
+      },
+      "baseline": "1.20.6",
+      "changed": {
+        "parameters": [],
+        "worldgen/structure_set": [],
+        "worldgen/structure": [],
+        "tags/worldgen/biome/has_structure": [],
+        "worldgen/noise": [],
+        "worldgen/density_function": [],
+        "worldgen/world_preset": [],
+        "worldgen/noise_settings": [],
+        "dimension_type": [
+          "overworld",
+          "overworld_caves",
+          "the_end"
+        ]
+      }
+    },
+    "1.20.1": {
+      "metadataUrl": "https://piston-meta.mojang.com/v1/packages/1da946f192ba586dbbd2b60f1283493caa532a42/1.20.1.json",
+      "metadataSha1": "1da946f192ba586dbbd2b60f1283493caa532a42",
+      "serverSha1": "84194a2f286ef7c14ed7ce0090dba59902951553",
+      "groupSha256": {
+        "parameters": "d91569b743a2d5e1b497209435def479b8780869ddde8a95636cb329173486f5",
+        "worldgen/structure_set": "6af6e96283fd7548541cb58c5c6316616638d0e3c81a576301d18e87b7703fbc",
+        "worldgen/structure": "482aaa84d99894d8da2de6d42a169ad35cb31379f7d0a1ed5153fb0d0e98ad17",
+        "tags/worldgen/biome/has_structure": "9d071fd38317dab71cb70f881591afe38bae007ba569996494b0387c60f89ef8",
+        "worldgen/noise": "d7ae3c50204913d411188a641af0be2ec64842664f883a1c0326ae918044ac37",
+        "worldgen/density_function": "791ab8be56f15fb89382ab156f93fe233aafaff30d031f78a377bc82ddd34c07",
+        "worldgen/world_preset": "b4734106c10ea51066eeb86bbadee5bfcb8a42acc7beb8786412324ee43236fe",
+        "worldgen/noise_settings": "c71988f14d7e79e2ed667745ab6ae9388e43dbaea52b09ac68c9314c69ee339b",
+        "dimension_type": "21360fd161cee49e5367ada2e4e82a805eba27672d60bc305e4123b4d6e61467"
+      },
+      "baseline": "1.20.6",
+      "changed": {
+        "parameters": [],
+        "worldgen/structure_set": [],
+        "worldgen/structure": [],
+        "tags/worldgen/biome/has_structure": [],
+        "worldgen/noise": [],
+        "worldgen/density_function": [],
+        "worldgen/world_preset": [],
+        "worldgen/noise_settings": [],
+        "dimension_type": [
+          "overworld",
+          "overworld_caves",
+          "the_end"
+        ]
+      }
+    },
+    "1.21.4": {
+      "metadataUrl": "https://piston-meta.mojang.com/v1/packages/0d60e4fb1a88854370b1b17da2ce78878f04a00c/1.21.4.json",
+      "metadataSha1": "0d60e4fb1a88854370b1b17da2ce78878f04a00c",
+      "serverSha1": "4707d00eb834b446575d89a61a11b5d548d8c001",
+      "groupSha256": {
+        "parameters": "aa6ca92cfc49b5df4e65e9c78f093201696c8bf11db4c5cfca9964683083ef85",
+        "worldgen/structure_set": "3aa1df4b9abd164b0d0f0e101cd52bc79f8e1bdd4f72a48379419e437867e47e",
+        "worldgen/structure": "235ffc0f1d4a47d26b5f70809e324b5311898234b2418ae352a00a8f5dea587b",
+        "tags/worldgen/biome/has_structure": "31c16de042f7b55b7e6de67fe3cabd77b84c2f0237f3584328ed1a73b968cfb3",
+        "worldgen/noise": "d7ae3c50204913d411188a641af0be2ec64842664f883a1c0326ae918044ac37",
+        "worldgen/density_function": "791ab8be56f15fb89382ab156f93fe233aafaff30d031f78a377bc82ddd34c07",
+        "worldgen/world_preset": "b4734106c10ea51066eeb86bbadee5bfcb8a42acc7beb8786412324ee43236fe",
+        "worldgen/noise_settings": "c71988f14d7e79e2ed667745ab6ae9388e43dbaea52b09ac68c9314c69ee339b",
+        "dimension_type": "89313faffa7e4d2c82d0bfc6c80691b6342e1586f6e210a541aa1b0f8fc639e8"
+      },
+      "baseline": "1.21.4",
+      "changed": {
+        "parameters": [],
+        "worldgen/structure_set": [],
+        "worldgen/structure": [],
+        "tags/worldgen/biome/has_structure": [],
+        "worldgen/noise": [],
+        "worldgen/density_function": [],
+        "worldgen/world_preset": [],
+        "worldgen/noise_settings": [],
+        "dimension_type": []
+      }
+    },
+    "1.21.5": {
+      "metadataUrl": "https://piston-meta.mojang.com/v1/packages/503fd8a4d138b3824c75255d62d3cb36e0cca39f/1.21.5.json",
+      "metadataSha1": "503fd8a4d138b3824c75255d62d3cb36e0cca39f",
+      "serverSha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+      "groupSha256": {
+        "parameters": "23c75fd901d5b20788369b769a084efc4ac072aadbcf18cd04c8c532df14672a",
+        "worldgen/structure_set": "3aa1df4b9abd164b0d0f0e101cd52bc79f8e1bdd4f72a48379419e437867e47e",
+        "worldgen/structure": "235ffc0f1d4a47d26b5f70809e324b5311898234b2418ae352a00a8f5dea587b",
+        "tags/worldgen/biome/has_structure": "e71b9d3a0f027ec42c852650bfd1a7aeef999eddfed5d3d5050637a4383d7b55",
+        "worldgen/noise": "d7ae3c50204913d411188a641af0be2ec64842664f883a1c0326ae918044ac37",
+        "worldgen/density_function": "791ab8be56f15fb89382ab156f93fe233aafaff30d031f78a377bc82ddd34c07",
+        "worldgen/world_preset": "b4734106c10ea51066eeb86bbadee5bfcb8a42acc7beb8786412324ee43236fe",
+        "worldgen/noise_settings": "c71988f14d7e79e2ed667745ab6ae9388e43dbaea52b09ac68c9314c69ee339b",
+        "dimension_type": "89313faffa7e4d2c82d0bfc6c80691b6342e1586f6e210a541aa1b0f8fc639e8"
+      },
+      "baseline": "1.21.4",
+      "changed": {
+        "parameters": [
+          "overworld"
+        ],
+        "worldgen/structure_set": [],
+        "worldgen/structure": [],
+        "tags/worldgen/biome/has_structure": [
+          "trial_chambers",
+          "woodland_mansion"
+        ],
+        "worldgen/noise": [],
+        "worldgen/density_function": [],
+        "worldgen/world_preset": [],
+        "worldgen/noise_settings": [],
+        "dimension_type": []
+      }
+    },
+    "1.21.6": {
+      "metadataUrl": "https://piston-meta.mojang.com/v1/packages/ed751bf1f57ef942c50d56627de36b2eca9e2ff9/1.21.6.json",
+      "metadataSha1": "ed751bf1f57ef942c50d56627de36b2eca9e2ff9",
+      "serverSha1": "6e64dcabba3c01a7271b4fa6bd898483b794c59b",
+      "groupSha256": {
+        "parameters": "23c75fd901d5b20788369b769a084efc4ac072aadbcf18cd04c8c532df14672a",
+        "worldgen/structure_set": "3aa1df4b9abd164b0d0f0e101cd52bc79f8e1bdd4f72a48379419e437867e47e",
+        "worldgen/structure": "235ffc0f1d4a47d26b5f70809e324b5311898234b2418ae352a00a8f5dea587b",
+        "tags/worldgen/biome/has_structure": "e71b9d3a0f027ec42c852650bfd1a7aeef999eddfed5d3d5050637a4383d7b55",
+        "worldgen/noise": "d7ae3c50204913d411188a641af0be2ec64842664f883a1c0326ae918044ac37",
+        "worldgen/density_function": "791ab8be56f15fb89382ab156f93fe233aafaff30d031f78a377bc82ddd34c07",
+        "worldgen/world_preset": "b4734106c10ea51066eeb86bbadee5bfcb8a42acc7beb8786412324ee43236fe",
+        "worldgen/noise_settings": "c71988f14d7e79e2ed667745ab6ae9388e43dbaea52b09ac68c9314c69ee339b",
+        "dimension_type": "402a07d01e4b2b07d90b2f317c8b3cfacb787688b982ad0316c921d2a914bea6"
+      },
+      "baseline": "1.21.4",
+      "changed": {
+        "parameters": [
+          "overworld"
+        ],
+        "worldgen/structure_set": [],
+        "worldgen/structure": [],
+        "tags/worldgen/biome/has_structure": [
+          "trial_chambers",
+          "woodland_mansion"
+        ],
+        "worldgen/noise": [],
+        "worldgen/density_function": [],
+        "worldgen/world_preset": [],
+        "worldgen/noise_settings": [],
+        "dimension_type": [
+          "overworld",
+          "overworld_caves"
+        ]
+      }
+    },
+    "1.21.7": {
+      "metadataUrl": "https://piston-meta.mojang.com/v1/packages/acabd0ce56c2ee92524640c7e6c251e40808018d/1.21.7.json",
+      "metadataSha1": "acabd0ce56c2ee92524640c7e6c251e40808018d",
+      "serverSha1": "05e4b48fbc01f0385adb74bcff9751d34552486c",
+      "groupSha256": {
+        "parameters": "23c75fd901d5b20788369b769a084efc4ac072aadbcf18cd04c8c532df14672a",
+        "worldgen/structure_set": "3aa1df4b9abd164b0d0f0e101cd52bc79f8e1bdd4f72a48379419e437867e47e",
+        "worldgen/structure": "235ffc0f1d4a47d26b5f70809e324b5311898234b2418ae352a00a8f5dea587b",
+        "tags/worldgen/biome/has_structure": "e71b9d3a0f027ec42c852650bfd1a7aeef999eddfed5d3d5050637a4383d7b55",
+        "worldgen/noise": "d7ae3c50204913d411188a641af0be2ec64842664f883a1c0326ae918044ac37",
+        "worldgen/density_function": "791ab8be56f15fb89382ab156f93fe233aafaff30d031f78a377bc82ddd34c07",
+        "worldgen/world_preset": "b4734106c10ea51066eeb86bbadee5bfcb8a42acc7beb8786412324ee43236fe",
+        "worldgen/noise_settings": "c71988f14d7e79e2ed667745ab6ae9388e43dbaea52b09ac68c9314c69ee339b",
+        "dimension_type": "402a07d01e4b2b07d90b2f317c8b3cfacb787688b982ad0316c921d2a914bea6"
+      },
+      "baseline": "1.21.4",
+      "changed": {
+        "parameters": [
+          "overworld"
+        ],
+        "worldgen/structure_set": [],
+        "worldgen/structure": [],
+        "tags/worldgen/biome/has_structure": [
+          "trial_chambers",
+          "woodland_mansion"
+        ],
+        "worldgen/noise": [],
+        "worldgen/density_function": [],
+        "worldgen/world_preset": [],
+        "worldgen/noise_settings": [],
+        "dimension_type": [
+          "overworld",
+          "overworld_caves"
+        ]
+      }
+    },
+    "1.21.8": {
+      "metadataUrl": "https://piston-meta.mojang.com/v1/packages/592a04e0877cc3f7366d7b348fdd3caba7c73447/1.21.8.json",
+      "metadataSha1": "592a04e0877cc3f7366d7b348fdd3caba7c73447",
+      "serverSha1": "6bce4ef400e4efaa63a13d5e6f6b500be969ef81",
+      "groupSha256": {
+        "parameters": "23c75fd901d5b20788369b769a084efc4ac072aadbcf18cd04c8c532df14672a",
+        "worldgen/structure_set": "3aa1df4b9abd164b0d0f0e101cd52bc79f8e1bdd4f72a48379419e437867e47e",
+        "worldgen/structure": "235ffc0f1d4a47d26b5f70809e324b5311898234b2418ae352a00a8f5dea587b",
+        "tags/worldgen/biome/has_structure": "e71b9d3a0f027ec42c852650bfd1a7aeef999eddfed5d3d5050637a4383d7b55",
+        "worldgen/noise": "d7ae3c50204913d411188a641af0be2ec64842664f883a1c0326ae918044ac37",
+        "worldgen/density_function": "791ab8be56f15fb89382ab156f93fe233aafaff30d031f78a377bc82ddd34c07",
+        "worldgen/world_preset": "b4734106c10ea51066eeb86bbadee5bfcb8a42acc7beb8786412324ee43236fe",
+        "worldgen/noise_settings": "c71988f14d7e79e2ed667745ab6ae9388e43dbaea52b09ac68c9314c69ee339b",
+        "dimension_type": "402a07d01e4b2b07d90b2f317c8b3cfacb787688b982ad0316c921d2a914bea6"
+      },
+      "baseline": "1.21.4",
+      "changed": {
+        "parameters": [
+          "overworld"
+        ],
+        "worldgen/structure_set": [],
+        "worldgen/structure": [],
+        "tags/worldgen/biome/has_structure": [
+          "trial_chambers",
+          "woodland_mansion"
+        ],
+        "worldgen/noise": [],
+        "worldgen/density_function": [],
+        "worldgen/world_preset": [],
+        "worldgen/noise_settings": [],
+        "dimension_type": [
+          "overworld",
+          "overworld_caves"
+        ]
+      }
+    },
+    "1.21.9": {
+      "metadataUrl": "https://piston-meta.mojang.com/v1/packages/13b25aa39f27963559ea88cb9c11eb57f8022dc5/1.21.9.json",
+      "metadataSha1": "13b25aa39f27963559ea88cb9c11eb57f8022dc5",
+      "serverSha1": "11e54c2081420a4d49db3007e66c80a22579ff2a",
+      "groupSha256": {
+        "parameters": "23c75fd901d5b20788369b769a084efc4ac072aadbcf18cd04c8c532df14672a",
+        "worldgen/structure_set": "3aa1df4b9abd164b0d0f0e101cd52bc79f8e1bdd4f72a48379419e437867e47e",
+        "worldgen/structure": "235ffc0f1d4a47d26b5f70809e324b5311898234b2418ae352a00a8f5dea587b",
+        "tags/worldgen/biome/has_structure": "e71b9d3a0f027ec42c852650bfd1a7aeef999eddfed5d3d5050637a4383d7b55",
+        "worldgen/noise": "d7ae3c50204913d411188a641af0be2ec64842664f883a1c0326ae918044ac37",
+        "worldgen/density_function": "791ab8be56f15fb89382ab156f93fe233aafaff30d031f78a377bc82ddd34c07",
+        "worldgen/world_preset": "b4734106c10ea51066eeb86bbadee5bfcb8a42acc7beb8786412324ee43236fe",
+        "worldgen/noise_settings": "3cda536f3c9fe381846a4bbd54d773dd1d21a8354e0050556b2f763bb4359516",
+        "dimension_type": "9ff8c6863b88517eeab9410e0e864d0ac9ec55652d0774f756f9a94b53fb4880"
+      },
+      "baseline": "1.21.4",
+      "changed": {
+        "parameters": [
+          "overworld"
+        ],
+        "worldgen/structure_set": [],
+        "worldgen/structure": [],
+        "tags/worldgen/biome/has_structure": [
+          "trial_chambers",
+          "woodland_mansion"
+        ],
+        "worldgen/noise": [],
+        "worldgen/density_function": [],
+        "worldgen/world_preset": [],
+        "worldgen/noise_settings": [
+          "amplified",
+          "caves",
+          "end",
+          "floating_islands",
+          "large_biomes",
+          "nether",
+          "overworld"
+        ],
+        "dimension_type": [
+          "overworld",
+          "overworld_caves",
+          "the_end"
+        ]
+      }
+    },
+    "1.21.10": {
+      "metadataUrl": "https://piston-meta.mojang.com/v1/packages/e64d5f0e02f5b6d6a7a5eefc11419d33ca120ad9/1.21.10.json",
+      "metadataSha1": "e64d5f0e02f5b6d6a7a5eefc11419d33ca120ad9",
+      "serverSha1": "95495a7f485eedd84ce928cef5e223b757d2f764",
+      "groupSha256": {
+        "parameters": "23c75fd901d5b20788369b769a084efc4ac072aadbcf18cd04c8c532df14672a",
+        "worldgen/structure_set": "3aa1df4b9abd164b0d0f0e101cd52bc79f8e1bdd4f72a48379419e437867e47e",
+        "worldgen/structure": "235ffc0f1d4a47d26b5f70809e324b5311898234b2418ae352a00a8f5dea587b",
+        "tags/worldgen/biome/has_structure": "e71b9d3a0f027ec42c852650bfd1a7aeef999eddfed5d3d5050637a4383d7b55",
+        "worldgen/noise": "d7ae3c50204913d411188a641af0be2ec64842664f883a1c0326ae918044ac37",
+        "worldgen/density_function": "791ab8be56f15fb89382ab156f93fe233aafaff30d031f78a377bc82ddd34c07",
+        "worldgen/world_preset": "b4734106c10ea51066eeb86bbadee5bfcb8a42acc7beb8786412324ee43236fe",
+        "worldgen/noise_settings": "3cda536f3c9fe381846a4bbd54d773dd1d21a8354e0050556b2f763bb4359516",
+        "dimension_type": "9ff8c6863b88517eeab9410e0e864d0ac9ec55652d0774f756f9a94b53fb4880"
+      },
+      "baseline": "1.21.4",
+      "changed": {
+        "parameters": [
+          "overworld"
+        ],
+        "worldgen/structure_set": [],
+        "worldgen/structure": [],
+        "tags/worldgen/biome/has_structure": [
+          "trial_chambers",
+          "woodland_mansion"
+        ],
+        "worldgen/noise": [],
+        "worldgen/density_function": [],
+        "worldgen/world_preset": [],
+        "worldgen/noise_settings": [
+          "amplified",
+          "caves",
+          "end",
+          "floating_islands",
+          "large_biomes",
+          "nether",
+          "overworld"
+        ],
+        "dimension_type": [
+          "overworld",
+          "overworld_caves",
+          "the_end"
+        ]
+      }
+    },
+    "1.21.11": {
+      "metadataUrl": "https://piston-meta.mojang.com/v1/packages/c31ecfe312733cd148b29153a67639c60c640b0f/1.21.11.json",
+      "metadataSha1": "c31ecfe312733cd148b29153a67639c60c640b0f",
+      "serverSha1": "64bb6d763bed0a9f1d632ec347938594144943ed",
+      "groupSha256": {
+        "parameters": "23c75fd901d5b20788369b769a084efc4ac072aadbcf18cd04c8c532df14672a",
+        "worldgen/structure_set": "3aa1df4b9abd164b0d0f0e101cd52bc79f8e1bdd4f72a48379419e437867e47e",
+        "worldgen/structure": "235ffc0f1d4a47d26b5f70809e324b5311898234b2418ae352a00a8f5dea587b",
+        "tags/worldgen/biome/has_structure": "e71b9d3a0f027ec42c852650bfd1a7aeef999eddfed5d3d5050637a4383d7b55",
+        "worldgen/noise": "d7ae3c50204913d411188a641af0be2ec64842664f883a1c0326ae918044ac37",
+        "worldgen/density_function": "791ab8be56f15fb89382ab156f93fe233aafaff30d031f78a377bc82ddd34c07",
+        "worldgen/world_preset": "b4734106c10ea51066eeb86bbadee5bfcb8a42acc7beb8786412324ee43236fe",
+        "worldgen/noise_settings": "3cda536f3c9fe381846a4bbd54d773dd1d21a8354e0050556b2f763bb4359516",
+        "dimension_type": "ff7364c8f3fc89e31167bce9a3ca4e1a91cf07faa9c3f1728b55b6188175a222"
+      },
+      "baseline": "1.21.4",
+      "changed": {
+        "parameters": [
+          "overworld"
+        ],
+        "worldgen/structure_set": [],
+        "worldgen/structure": [],
+        "tags/worldgen/biome/has_structure": [
+          "trial_chambers",
+          "woodland_mansion"
+        ],
+        "worldgen/noise": [],
+        "worldgen/density_function": [],
+        "worldgen/world_preset": [],
+        "worldgen/noise_settings": [
+          "amplified",
+          "caves",
+          "end",
+          "floating_islands",
+          "large_biomes",
+          "nether",
+          "overworld"
+        ],
+        "dimension_type": [
+          "overworld",
+          "overworld_caves",
+          "the_end",
+          "the_nether"
+        ]
+      }
+    },
+    "26.1": {
+      "metadataUrl": "https://piston-meta.mojang.com/v1/packages/4d43f0a7dce9c5ed3d23de550070114d8e09a65b/26.1.json",
+      "metadataSha1": "4d43f0a7dce9c5ed3d23de550070114d8e09a65b",
+      "serverSha1": "3872a7f07a1a595e651aef8b058dfc2bb3772f46",
+      "groupSha256": {
+        "parameters": "23c75fd901d5b20788369b769a084efc4ac072aadbcf18cd04c8c532df14672a",
+        "worldgen/structure_set": "3aa1df4b9abd164b0d0f0e101cd52bc79f8e1bdd4f72a48379419e437867e47e",
+        "worldgen/structure": "235ffc0f1d4a47d26b5f70809e324b5311898234b2418ae352a00a8f5dea587b",
+        "tags/worldgen/biome/has_structure": "e71b9d3a0f027ec42c852650bfd1a7aeef999eddfed5d3d5050637a4383d7b55",
+        "worldgen/noise": "88bc728aaddb56438b5cc461ddd96bbbfc5444013845cc036ce844bf16e9fc12",
+        "worldgen/density_function": "791ab8be56f15fb89382ab156f93fe233aafaff30d031f78a377bc82ddd34c07",
+        "worldgen/world_preset": "b4734106c10ea51066eeb86bbadee5bfcb8a42acc7beb8786412324ee43236fe",
+        "worldgen/noise_settings": "71943e7b78fc34f502059dcc6137f93dfcf0a7ebf3e973f594c996dfd6b9992a",
+        "dimension_type": "7b1c156d04d22d9f43b140749062ae182a955512edef81916c959b74bbb9d647"
+      },
+      "baseline": "1.21.4",
+      "changed": {
+        "parameters": [
+          "overworld"
+        ],
+        "worldgen/structure_set": [],
+        "worldgen/structure": [],
+        "tags/worldgen/biome/has_structure": [
+          "trial_chambers",
+          "woodland_mansion"
+        ],
+        "worldgen/noise": [
+          "nether/temperature",
+          "nether/vegetation"
+        ],
+        "worldgen/density_function": [],
+        "worldgen/world_preset": [],
+        "worldgen/noise_settings": [
+          "amplified",
+          "caves",
+          "end",
+          "floating_islands",
+          "large_biomes",
+          "nether",
+          "overworld"
+        ],
+        "dimension_type": [
+          "overworld",
+          "overworld_caves",
+          "the_end",
+          "the_nether"
+        ]
+      }
+    },
+    "26.1.1": {
+      "metadataUrl": "https://piston-meta.mojang.com/v1/packages/e5371d433710dca37a371b6f6f938f6c45f85643/26.1.1.json",
+      "metadataSha1": "e5371d433710dca37a371b6f6f938f6c45f85643",
+      "serverSha1": "49c8195703ad0ba4f0a4efbccfd85a4a8ca57431",
+      "groupSha256": {
+        "parameters": "23c75fd901d5b20788369b769a084efc4ac072aadbcf18cd04c8c532df14672a",
+        "worldgen/structure_set": "3aa1df4b9abd164b0d0f0e101cd52bc79f8e1bdd4f72a48379419e437867e47e",
+        "worldgen/structure": "235ffc0f1d4a47d26b5f70809e324b5311898234b2418ae352a00a8f5dea587b",
+        "tags/worldgen/biome/has_structure": "e71b9d3a0f027ec42c852650bfd1a7aeef999eddfed5d3d5050637a4383d7b55",
+        "worldgen/noise": "88bc728aaddb56438b5cc461ddd96bbbfc5444013845cc036ce844bf16e9fc12",
+        "worldgen/density_function": "791ab8be56f15fb89382ab156f93fe233aafaff30d031f78a377bc82ddd34c07",
+        "worldgen/world_preset": "b4734106c10ea51066eeb86bbadee5bfcb8a42acc7beb8786412324ee43236fe",
+        "worldgen/noise_settings": "71943e7b78fc34f502059dcc6137f93dfcf0a7ebf3e973f594c996dfd6b9992a",
+        "dimension_type": "7b1c156d04d22d9f43b140749062ae182a955512edef81916c959b74bbb9d647"
+      },
+      "baseline": "1.21.4",
+      "changed": {
+        "parameters": [
+          "overworld"
+        ],
+        "worldgen/structure_set": [],
+        "worldgen/structure": [],
+        "tags/worldgen/biome/has_structure": [
+          "trial_chambers",
+          "woodland_mansion"
+        ],
+        "worldgen/noise": [
+          "nether/temperature",
+          "nether/vegetation"
+        ],
+        "worldgen/density_function": [],
+        "worldgen/world_preset": [],
+        "worldgen/noise_settings": [
+          "amplified",
+          "caves",
+          "end",
+          "floating_islands",
+          "large_biomes",
+          "nether",
+          "overworld"
+        ],
+        "dimension_type": [
+          "overworld",
+          "overworld_caves",
+          "the_end",
+          "the_nether"
+        ]
+      }
+    },
+    "26.1.2": {
+      "metadataUrl": "https://piston-meta.mojang.com/v1/packages/2e24cd7bdce60b3877c9099e16bd1da74e5eb6b7/26.1.2.json",
+      "metadataSha1": "2e24cd7bdce60b3877c9099e16bd1da74e5eb6b7",
+      "serverSha1": "97ccd4c0ed3f81bbb7bfacddd1090b0c56f9bc51",
+      "groupSha256": {
+        "parameters": "23c75fd901d5b20788369b769a084efc4ac072aadbcf18cd04c8c532df14672a",
+        "worldgen/structure_set": "3aa1df4b9abd164b0d0f0e101cd52bc79f8e1bdd4f72a48379419e437867e47e",
+        "worldgen/structure": "235ffc0f1d4a47d26b5f70809e324b5311898234b2418ae352a00a8f5dea587b",
+        "tags/worldgen/biome/has_structure": "e71b9d3a0f027ec42c852650bfd1a7aeef999eddfed5d3d5050637a4383d7b55",
+        "worldgen/noise": "88bc728aaddb56438b5cc461ddd96bbbfc5444013845cc036ce844bf16e9fc12",
+        "worldgen/density_function": "791ab8be56f15fb89382ab156f93fe233aafaff30d031f78a377bc82ddd34c07",
+        "worldgen/world_preset": "b4734106c10ea51066eeb86bbadee5bfcb8a42acc7beb8786412324ee43236fe",
+        "worldgen/noise_settings": "71943e7b78fc34f502059dcc6137f93dfcf0a7ebf3e973f594c996dfd6b9992a",
+        "dimension_type": "7b1c156d04d22d9f43b140749062ae182a955512edef81916c959b74bbb9d647"
+      },
+      "baseline": "1.21.4",
+      "changed": {
+        "parameters": [
+          "overworld"
+        ],
+        "worldgen/structure_set": [],
+        "worldgen/structure": [],
+        "tags/worldgen/biome/has_structure": [
+          "trial_chambers",
+          "woodland_mansion"
+        ],
+        "worldgen/noise": [
+          "nether/temperature",
+          "nether/vegetation"
+        ],
+        "worldgen/density_function": [],
+        "worldgen/world_preset": [],
+        "worldgen/noise_settings": [
+          "amplified",
+          "caves",
+          "end",
+          "floating_islands",
+          "large_biomes",
+          "nether",
+          "overworld"
+        ],
+        "dimension_type": [
+          "overworld",
+          "overworld_caves",
+          "the_end",
+          "the_nether"
+        ]
+      }
+    },
+    "26.2": {
+      "metadataUrl": "https://piston-meta.mojang.com/v1/packages/014ad484f47f238930708435310d64482631a969/26.2.json",
+      "metadataSha1": "014ad484f47f238930708435310d64482631a969",
+      "serverSha1": "823e2250d24b3ddac457a60c92a6a941943fcd6a",
+      "groupSha256": {
+        "parameters": "c069c4b4acda5c0c189aba23a83dd9a5ed1fe2f085f188b0f38cd5e4a83b8d1b",
+        "worldgen/structure_set": "3aa1df4b9abd164b0d0f0e101cd52bc79f8e1bdd4f72a48379419e437867e47e",
+        "worldgen/structure": "235ffc0f1d4a47d26b5f70809e324b5311898234b2418ae352a00a8f5dea587b",
+        "tags/worldgen/biome/has_structure": "c8e10b0154b029b540a9d8718b94fe84942b201d66cea5b85a4d49a698923ed2",
+        "worldgen/noise": "814515643df4be42fa8ca9fb83ebc61bceba055585083ee927c085c280cf894e",
+        "worldgen/density_function": "582b93eda46d289d7cc3f408a38def62dd2a18b63f0c0fdc92c25e677d8adbac",
+        "worldgen/world_preset": "1c13f49a29091fded1d6210a348105a4200c103f172f03930c960b73cfa386da",
+        "worldgen/noise_settings": "8a0710999b3f6f573fd5b3791d6ec194c0eb0508f781803f86fd3eda10fc9191",
+        "dimension_type": "7b1c156d04d22d9f43b140749062ae182a955512edef81916c959b74bbb9d647"
+      },
+      "baseline": "1.21.4",
+      "changed": {
+        "parameters": [
+          "overworld"
+        ],
+        "worldgen/structure_set": [],
+        "worldgen/structure": [],
+        "tags/worldgen/biome/has_structure": [
+          "mineshaft",
+          "ruined_portal_standard",
+          "trial_chambers",
+          "woodland_mansion"
+        ],
+        "worldgen/noise": [
+          "nether/temperature",
+          "nether/vegetation",
+          "sulfur_cave_gradient"
+        ],
+        "worldgen/density_function": [
+          "overworld/caves/entrances",
+          "overworld/caves/spaghetti_2d",
+          "overworld/sloped_cheese",
+          "overworld_amplified/sloped_cheese",
+          "overworld_large_biomes/sloped_cheese"
+        ],
+        "worldgen/world_preset": [
+          "flat_all_dimensions"
+        ],
+        "worldgen/noise_settings": [
+          "amplified",
+          "caves",
+          "end",
+          "floating_islands",
+          "large_biomes",
+          "nether",
+          "overworld"
+        ],
+        "dimension_type": [
+          "overworld",
+          "overworld_caves",
+          "the_end",
+          "the_nether"
+        ]
+      }
+    },
+    "26.3": {
+      "metadataUrl": "https://piston-meta.mojang.com/v1/packages/1b9e8c024b5f63994b6fe842d1adec0ea25bc264/26.3.json",
+      "metadataSha1": "1b9e8c024b5f63994b6fe842d1adec0ea25bc264",
+      "serverSha1": "33680f5f2ac32864d6d7cf5e56a705fdb3e05f4c",
+      "groupSha256": {
+        "parameters": "db044ab0aee1156ce9890332f4c41c9c23b42133b1d523c68a33b12f0a218800",
+        "worldgen/structure_set": "2b666e9a5a435c7688a7615db6c5af6bc1e74ad8a15365ebff60dd8916677cac",
+        "worldgen/structure": "18b8196126036ca2fbe44804bc1be63b770381963e5f52da7aae26b6fea85230",
+        "tags/worldgen/biome/has_structure": "cc0050dee39446180fb74326a696993f28d7514e8210aa95a676bcac297d9bf2",
+        "worldgen/noise": "438919ddf4a003df5cd8a0aef869d8c49a4450dca1d61a3a33a4ff50a6701b63",
+        "worldgen/density_function": "d7f84b7f94c8622eecfc972e165668aa5dd559d935a9f55961e7ea4e815da9bd",
+        "worldgen/world_preset": "1c13f49a29091fded1d6210a348105a4200c103f172f03930c960b73cfa386da",
+        "worldgen/noise_settings": "7832b79023b568cfc22f6171e025507769b036944ff71e1c7b22dff7c1b39077",
+        "dimension_type": "244afda1130a5bffce8e3fff7c3ac414b4dd18e61a13f573ef965da7365024cf"
+      },
+      "baseline": "1.21.4",
+      "changed": {
+        "parameters": [
+          "overworld"
+        ],
+        "worldgen/structure_set": [
+          "abandoned_camp"
+        ],
+        "worldgen/structure": [
+          "abandoned_camp_bamboo_jungle",
+          "abandoned_camp_birch_forest",
+          "abandoned_camp_cherry_grove",
+          "abandoned_camp_dappled_forest",
+          "abandoned_camp_flower_forest",
+          "abandoned_camp_forest",
+          "abandoned_camp_meadow",
+          "abandoned_camp_old_growth_birch_forest",
+          "abandoned_camp_old_growth_pine_taiga",
+          "abandoned_camp_old_growth_spruce_taiga",
+          "abandoned_camp_pale_garden",
+          "abandoned_camp_savanna",
+          "abandoned_camp_snowy_taiga",
+          "abandoned_camp_sparse_jungle",
+          "abandoned_camp_swamp",
+          "abandoned_camp_taiga",
+          "abandoned_camp_windswept_forest",
+          "abandoned_camp_wooded_badlands",
+          "fortress",
+          "monument",
+          "pillager_outpost",
+          "ruined_portal",
+          "ruined_portal_jungle",
+          "ruined_portal_mountain",
+          "ruined_portal_nether",
+          "swamp_hut"
+        ],
+        "tags/worldgen/biome/has_structure": [
+          "abandoned_camp_bamboo_jungle",
+          "abandoned_camp_birch_forest",
+          "abandoned_camp_cherry_grove",
+          "abandoned_camp_dappled_forest",
+          "abandoned_camp_flower_forest",
+          "abandoned_camp_forest",
+          "abandoned_camp_meadow",
+          "abandoned_camp_old_growth_birch_forest",
+          "abandoned_camp_old_growth_pine_taiga",
+          "abandoned_camp_old_growth_spruce_taiga",
+          "abandoned_camp_pale_garden",
+          "abandoned_camp_savanna",
+          "abandoned_camp_snowy_taiga",
+          "abandoned_camp_sparse_jungle",
+          "abandoned_camp_swamp",
+          "abandoned_camp_taiga",
+          "abandoned_camp_windswept_forest",
+          "abandoned_camp_wooded_badlands",
+          "mineshaft",
+          "ruined_portal_standard",
+          "trial_chambers",
+          "woodland_mansion"
+        ],
+        "worldgen/noise": [
+          "aquifer_barrier",
+          "aquifer_fluid_level_floodedness",
+          "aquifer_fluid_level_spread",
+          "aquifer_lava",
+          "badlands_pillar",
+          "badlands_pillar_roof",
+          "badlands_surface",
+          "calcite",
+          "cave_cheese",
+          "cave_entrance",
+          "cave_layer",
+          "clay_bands_offset",
+          "continentalness",
+          "continentalness_large",
+          "erosion",
+          "erosion_large",
+          "gravel",
+          "gravel_layer",
+          "ice",
+          "iceberg_pillar",
+          "iceberg_pillar_roof",
+          "iceberg_surface",
+          "jagged",
+          "nether/temperature",
+          "nether/vegetation",
+          "nether_state_selector",
+          "nether_wart",
+          "netherrack",
+          "noodle",
+          "noodle_ridge_a",
+          "noodle_ridge_b",
+          "noodle_thickness",
+          "offset",
+          "ore_gap",
+          "ore_vein_a",
+          "ore_vein_b",
+          "ore_veininess",
+          "packed_ice",
+          "patch",
+          "pillar",
+          "pillar_rareness",
+          "pillar_thickness",
+          "powder_snow",
+          "ridge",
+          "small_patch",
+          "soul_sand_layer",
+          "spaghetti_2d",
+          "spaghetti_2d_elevation",
+          "spaghetti_2d_modulator",
+          "spaghetti_2d_thickness",
+          "spaghetti_3d_1",
+          "spaghetti_3d_2",
+          "spaghetti_3d_rarity",
+          "spaghetti_3d_thickness",
+          "spaghetti_roughness",
+          "spaghetti_roughness_modulator",
+          "sulfur_cave_gradient",
+          "surface",
+          "surface_secondary",
+          "surface_swamp",
+          "temperature",
+          "temperature_large",
+          "vegetation",
+          "vegetation_large"
+        ],
+        "worldgen/density_function": [
+          "end/islands",
+          "end/sloped_cheese",
+          "overworld/caves/entrances",
+          "overworld/caves/noodle",
+          "overworld/caves/pillars",
+          "overworld/caves/spaghetti_2d",
+          "overworld/caves/spaghetti_2d_thickness_modulator",
+          "overworld/caves/spaghetti_roughness_function",
+          "overworld/chunk_surface_level",
+          "overworld/continents",
+          "overworld/depth",
+          "overworld/erosion",
+          "overworld/factor",
+          "overworld/final_density",
+          "overworld/jaggedness",
+          "overworld/offset",
+          "overworld/ore_vein/copper_density",
+          "overworld/ore_vein/gap",
+          "overworld/ore_vein/iron_density",
+          "overworld/ore_vein/mask",
+          "overworld/ore_vein/richness",
+          "overworld/ore_vein/toggle",
+          "overworld/preliminary_surface_level",
+          "overworld/ridges",
+          "overworld/ridges_folded",
+          "overworld/sloped_cheese",
+          "overworld/temperature",
+          "overworld/vegetation",
+          "overworld_amplified/chunk_surface_level",
+          "overworld_amplified/depth",
+          "overworld_amplified/factor",
+          "overworld_amplified/final_density",
+          "overworld_amplified/jaggedness",
+          "overworld_amplified/offset",
+          "overworld_amplified/preliminary_surface_level",
+          "overworld_amplified/sloped_cheese",
+          "overworld_large_biomes/chunk_surface_level",
+          "overworld_large_biomes/continents",
+          "overworld_large_biomes/depth",
+          "overworld_large_biomes/erosion",
+          "overworld_large_biomes/factor",
+          "overworld_large_biomes/final_density",
+          "overworld_large_biomes/jaggedness",
+          "overworld_large_biomes/offset",
+          "overworld_large_biomes/preliminary_surface_level",
+          "overworld_large_biomes/sloped_cheese",
+          "overworld_large_biomes/temperature",
+          "overworld_large_biomes/vegetation",
+          "shift_x",
+          "shift_z",
+          "y"
+        ],
+        "worldgen/world_preset": [
+          "flat_all_dimensions"
+        ],
+        "worldgen/noise_settings": [
+          "amplified",
+          "caves",
+          "end",
+          "floating_islands",
+          "large_biomes",
+          "nether",
+          "overworld"
+        ],
+        "dimension_type": [
+          "overworld",
+          "overworld_caves",
+          "the_end",
+          "the_nether"
+        ]
+      }
+    }
+  }
+}

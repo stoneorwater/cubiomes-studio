@@ -1,0 +1,207 @@
+{
+  "1.20.6": {
+    "referenceProfile": "1.20.6",
+    "pointsPerDimension": 724,
+    "mismatchingPoints": {
+      "END": 18
+    },
+    "firstDifferences": {
+      "END": {
+        "point": [
+          -9223372036854775808,
+          802127,
+          93,
+          1140897
+        ],
+        "adapter": [
+          "minecraft:end_midlands",
+          "minecraft:end_midlands"
+        ],
+        "vanilla": [
+          "minecraft:end_highlands",
+          "minecraft:end_midlands"
+        ]
+      }
+    },
+    "rowsSha256": "05e3ff247b7951666008a46761e4ce9afe97d1a59791c09cea6e0b037820553b"
+  },
+  "1.20.4": {
+    "referenceProfile": "1.20.4",
+    "pointsPerDimension": 724,
+    "mismatchingPoints": {},
+    "firstDifferences": {},
+    "rowsSha256": "05e3ff247b7951666008a46761e4ce9afe97d1a59791c09cea6e0b037820553b"
+  },
+  "1.20.1": {
+    "referenceProfile": "1.20.1",
+    "pointsPerDimension": 724,
+    "mismatchingPoints": {},
+    "firstDifferences": {},
+    "rowsSha256": "05e3ff247b7951666008a46761e4ce9afe97d1a59791c09cea6e0b037820553b"
+  },
+  "1.21.4": {
+    "referenceProfile": "1.21.4",
+    "pointsPerDimension": 724,
+    "mismatchingPoints": {
+      "END": 18
+    },
+    "firstDifferences": {
+      "END": {
+        "point": [
+          -9223372036854775808,
+          802127,
+          93,
+          1140897
+        ],
+        "adapter": [
+          "minecraft:end_midlands",
+          "minecraft:end_midlands"
+        ],
+        "vanilla": [
+          "minecraft:end_highlands",
+          "minecraft:end_midlands"
+        ]
+      }
+    },
+    "rowsSha256": "163e3dfa2d7ea7906dad6055b771b0a31432be65130ef80ad746128b3ff9f949"
+  },
+  "1.21.5": {
+    "referenceProfile": "1.21.5",
+    "pointsPerDimension": 724,
+    "mismatchingPoints": {},
+    "firstDifferences": {},
+    "rowsSha256": "a9ef628fbc83cb74121893f84ed5324ce144c00aa9976f97347b8f84baad28b6"
+  },
+  "1.21.6": {
+    "referenceProfile": "1.21.6",
+    "pointsPerDimension": 724,
+    "mismatchingPoints": {},
+    "firstDifferences": {},
+    "rowsSha256": "a9ef628fbc83cb74121893f84ed5324ce144c00aa9976f97347b8f84baad28b6"
+  },
+  "1.21.7": {
+    "referenceProfile": "1.21.7",
+    "pointsPerDimension": 724,
+    "mismatchingPoints": {},
+    "firstDifferences": {},
+    "rowsSha256": "a9ef628fbc83cb74121893f84ed5324ce144c00aa9976f97347b8f84baad28b6"
+  },
+  "1.21.8": {
+    "referenceProfile": "1.21.8",
+    "pointsPerDimension": 724,
+    "mismatchingPoints": {},
+    "firstDifferences": {},
+    "rowsSha256": "a9ef628fbc83cb74121893f84ed5324ce144c00aa9976f97347b8f84baad28b6"
+  },
+  "1.21.9": {
+    "referenceProfile": "1.21.9",
+    "pointsPerDimension": 724,
+    "mismatchingPoints": {},
+    "firstDifferences": {},
+    "rowsSha256": "a9ef628fbc83cb74121893f84ed5324ce144c00aa9976f97347b8f84baad28b6"
+  },
+  "1.21.10": {
+    "referenceProfile": "1.21.10",
+    "pointsPerDimension": 724,
+    "mismatchingPoints": {},
+    "firstDifferences": {},
+    "rowsSha256": "a9ef628fbc83cb74121893f84ed5324ce144c00aa9976f97347b8f84baad28b6"
+  },
+  "1.21.11": {
+    "referenceProfile": "1.21.11",
+    "pointsPerDimension": 724,
+    "mismatchingPoints": {},
+    "firstDifferences": {},
+    "rowsSha256": "a9ef628fbc83cb74121893f84ed5324ce144c00aa9976f97347b8f84baad28b6"
+  },
+  "26.1": {
+    "referenceProfile": "26.1",
+    "pointsPerDimension": 724,
+    "mismatchingPoints": {},
+    "firstDifferences": {},
+    "rowsSha256": "a9ef628fbc83cb74121893f84ed5324ce144c00aa9976f97347b8f84baad28b6"
+  },
+  "26.1.1": {
+    "referenceProfile": "26.1.1",
+    "pointsPerDimension": 724,
+    "mismatchingPoints": {},
+    "firstDifferences": {},
+    "rowsSha256": "a9ef628fbc83cb74121893f84ed5324ce144c00aa9976f97347b8f84baad28b6"
+  },
+  "26.1.2": {
+    "referenceProfile": "26.1.2",
+    "pointsPerDimension": 724,
+    "mismatchingPoints": {},
+    "firstDifferences": {},
+    "rowsSha256": "a9ef628fbc83cb74121893f84ed5324ce144c00aa9976f97347b8f84baad28b6"
+  },
+  "26.2": {
+    "referenceProfile": "26.1.2",
+    "pointsPerDimension": 724,
+    "mismatchingPoints": {
+      "OVERWORLD": 4
+    },
+    "firstDifferences": {
+      "OVERWORLD": {
+        "point": [
+          -9223372036854775808,
+          -509520,
+          8,
+          -989801
+        ],
+        "adapter": [
+          "minecraft:lush_caves",
+          "minecraft:lush_caves"
+        ],
+        "vanilla": [
+          "minecraft:sulfur_caves",
+          "minecraft:lush_caves"
+        ]
+      }
+    },
+    "rowsSha256": "329da88484057076608e316443bbdf5d28140b5ca5c4afc0153986701fa9fc66"
+  },
+  "26.3": {
+    "referenceProfile": "26.1.2",
+    "pointsPerDimension": 724,
+    "mismatchingPoints": {
+      "OVERWORLD": 7,
+      "END": 323
+    },
+    "firstDifferences": {
+      "OVERWORLD": {
+        "point": [
+          -9223372036854775808,
+          -1093903,
+          38,
+          -1103309
+        ],
+        "adapter": [
+          "minecraft:plains",
+          "minecraft:plains"
+        ],
+        "vanilla": [
+          "minecraft:dappled_forest",
+          "minecraft:dappled_forest"
+        ]
+      },
+      "END": {
+        "point": [
+          -9223372036854775808,
+          179225,
+          27,
+          1137609
+        ],
+        "adapter": [
+          "minecraft:end_barrens",
+          "minecraft:end_barrens"
+        ],
+        "vanilla": [
+          "minecraft:end_highlands",
+          "minecraft:end_highlands"
+        ]
+      }
+    },
+    "rowsSha256": "57a69db2a6e7df04ee5fd1c1e15dcde3e08551fbdbe6ac06d4ec571102f16545"
+  }
+}

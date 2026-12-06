@@ -1,0 +1,38 @@
+[
+  {
+    "file": "biome.block.cbt1",
+    "version": "1.21.4",
+    "dimension": "minecraft:overworld",
+    "seed": "-9223372036854775808",
+    "lod": 0,
+    "tx": -1,
+    "tz": 0,
+    "y": -1,
+    "sha256": "accbfaf336422201056f68ad65595d6f3be365fc4506a8bbaf36e8c30a714b2f",
+    "valid": 65536
+  },
+  {
+    "file": "height.estimate.cbt1",
+    "version": "1.21.1",
+    "dimension": "minecraft:overworld",
+    "seed": "-1",
+    "lod": 2,
+    "tx": -1,
+    "tz": -1,
+    "y": 63,
+    "sha256": "3f4b1ffbf83b78bb73252c8eb6c08e0c8dfc9c80307221d0eb0cb58593890ccb",
+    "valid": 65536
+  },
+  {
+    "file": "climate.depth.cbt1",
+    "version": "1.21.4",
+    "dimension": "minecraft:overworld",
+    "seed": "-9223372036854775808",
+    "lod": 2,
+    "tx": 29296,
+    "tz": -1,
+    "y": -2,
+    "sha256": "b4488bed3c18427973b32cfc84756cff44f119d6bd88aeba77ed1a2961e04bfb",
+    "valid": 57344
+  }
+]

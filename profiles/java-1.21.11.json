@@ -1,0 +1,13 @@
+{
+  "profileId": "java-1.21.11",
+  "javaVersion": "1.21.11",
+  "adapter": "cubiomes-spring",
+  "upstreamVersion": "1.21 WD",
+  "upstreamSha": "e61f90580cbdd883214a8054670dacae655e59c0",
+  "presetId": "minecraft:normal",
+  "packs": [
+    "minecraft:vanilla"
+  ],
+  "proof": "experimental",
+  "officialServerSha1": "64bb6d763bed0a9f1d632ec347938594144943ed"
+}

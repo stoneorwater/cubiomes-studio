@@ -1,0 +1,12 @@
+{
+  "profileId": "java-1.11.2",
+  "javaVersion": "1.11.2",
+  "adapter": "cubiomes-legacy",
+  "upstreamVersion": "1.11.2",
+  "upstreamSha": "e61f90580cbdd883214a8054670dacae655e59c0",
+  "presetId": "minecraft:normal",
+  "packs": [
+    "minecraft:vanilla"
+  ],
+  "proof": "upstreamCompared"
+}

@@ -1,0 +1,1304 @@
+{
+  "meta": {
+    "apiMajor": 1,
+    "engineBuild": "1.1.0-45b1c0280b162448",
+    "logicalCpus": 24,
+    "profiles": [
+      {
+        "javaVersion": "1.0.0",
+        "packHash": "b9bcf78482918b493d095f49a96b8d1e9f5b02e923f9ff60d98d85e7f2ccf634",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.0.0",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.10.2",
+        "packHash": "de5662e0115f640b285fe26528bfe65fb4d62b394176301de141f169d5d77b82",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.10.2",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.11.2",
+        "packHash": "29462bb79460df78e22ccc461623a6fca186576a2749d6a5d2779adfd6fc4305",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.11.2",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.12.2",
+        "packHash": "f818b93bf4d9cfdd84471c244a4a1891a30d0004c87f8a7f8d93998711884fc4",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.12.2",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.12.2",
+        "packHash": "69c450ca79452525c9e099550335c650e86f2886e1e004e0a95e97208eb06078",
+        "presetId": "minecraft:large_biomes",
+        "profileId": "java-1.12.2-large-biomes",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.13.2",
+        "packHash": "de8782435458e899d5ddac2051ca3681ccafb66f8f6eb6e35142d06d7be26238",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.13.2",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.14.4",
+        "packHash": "bae5e4cd8ef97970466edc98198313422e7643f0a9caf75e30259c34c6eae3bd",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.14.4",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.15.2",
+        "packHash": "dfe322148dd4f90dc73a15fc7b6d0391ee9323a4c3cbf14bb000457d80cdd9a6",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.15.2",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.16.1",
+        "packHash": "91e3cc284bfa860edb0023f1a97b7d2fd041d921aad1737c8cba65891b277980",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.16.1",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.16.5",
+        "packHash": "112722abd7ab8786caca9a0e452aca75c14de9c352cc8d5eda4b4210470b90a3",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.16.5",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.16.5",
+        "packHash": "62f69242423e622eecf19c484bded7b54a5e11e03511e4e29e25d6f477376e9d",
+        "presetId": "minecraft:large_biomes",
+        "profileId": "java-1.16.5-large-biomes",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.17.1",
+        "packHash": "d16f3457d42441806cd2075b79a6cae97c3550892c983fb84b71f3f798a9f4a0",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.17.1",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.18.2",
+        "packHash": "77de37ed336ecc4fb234724950c35e716f445589c267fd67cc2d5a96defcd7ee",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.18.2",
+        "verifiedFeatures": [
+          "biomes",
+          "climate",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.18.2",
+        "packHash": "1e8c881e9173bdaac1acaf4672e5f8742fbf64563094367e8e705eae9ab6ff89",
+        "presetId": "minecraft:large_biomes",
+        "profileId": "java-1.18.2-large-biomes",
+        "verifiedFeatures": [
+          "biomes",
+          "climate",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.19.2",
+        "packHash": "bc6bf5dcfd74da17ce4f6f17d2b3fed1bc1bec96f1b6403e8a249729f5db4663",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.19.2",
+        "verifiedFeatures": [
+          "biomes",
+          "climate",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.19.4",
+        "packHash": "7931b33fa37fea661181f7ee09353c733d91da7e59fccd20363ed5473ad73397",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.19.4",
+        "verifiedFeatures": [
+          "biomes",
+          "climate",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.19.4",
+        "packHash": "796f511344515afe29123c56cdbee877414824adc7c553a70680b8ba95ecab16",
+        "presetId": "minecraft:large_biomes",
+        "profileId": "java-1.19.4-large-biomes",
+        "verifiedFeatures": [
+          "biomes",
+          "climate",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.2.5",
+        "packHash": "ab12d7f1c211850b04fb79c90cbdef11bc2f2c8c49a28dd40bba62847f598d04",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.2.5",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.20.1",
+        "packHash": "75ebb1d42663283c3bef6c24a3a1fc6d4feffcce894062a09b478156de79e518",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.20.1",
+        "verifiedFeatures": [
+          "vanillaBiomeParameters",
+          "sampledDimensionBiomes",
+          "vanillaStructureSets",
+          "oracleCompared"
+        ]
+      },
+      {
+        "javaVersion": "1.20.4",
+        "packHash": "bc8630a7a3f2d1d8919c79e7b8e3adc9ca370e7966b6cd913fd493dcfc1d6c4c",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.20.4",
+        "verifiedFeatures": [
+          "vanillaBiomeParameters",
+          "sampledDimensionBiomes",
+          "vanillaStructureSets",
+          "oracleCompared"
+        ]
+      },
+      {
+        "javaVersion": "1.20.6",
+        "packHash": "9af131f22c0de0626653a0ef3fd3ba9cb9c10302102dd2f59507fcb398870e5f",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.20.6",
+        "verifiedFeatures": [
+          "biomes",
+          "climate",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.20.6",
+        "packHash": "806b9af12a593308d9b0cd0bbc812ca56d441d760c2ac3c92de3fccc72f6495f",
+        "presetId": "minecraft:large_biomes",
+        "profileId": "java-1.20.6-large-biomes",
+        "verifiedFeatures": [
+          "biomes",
+          "climate",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.21.1",
+        "packHash": "02648a7f29e85f106c721886a2a962aab1a1cfae4404f8d055af71988d40cc45",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.21.1",
+        "verifiedFeatures": [
+          "biomes",
+          "climate",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.21.1",
+        "packHash": "ade5c2483c415b1e4eafa0f07fda582e7118d6483f06526288f5ab2963856922",
+        "presetId": "minecraft:large_biomes",
+        "profileId": "java-1.21.1-large-biomes",
+        "verifiedFeatures": [
+          "biomes",
+          "climate",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.21.10",
+        "packHash": "89a50f9c286124ebe86f6600c209e6e7ffe42f882d3f56ce7859c9375bfd3ceb",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.21.10",
+        "verifiedFeatures": [
+          "vanillaBiomeParameters",
+          "sampledDimensionBiomes",
+          "vanillaStructureSets",
+          "oracleCompared"
+        ]
+      },
+      {
+        "javaVersion": "1.21.11",
+        "packHash": "cc6fbded1bccdc6737c8d85293510a4441e37a95788250254f01e10b77b07093",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.21.11",
+        "verifiedFeatures": [
+          "vanillaBiomeParameters",
+          "sampledDimensionBiomes",
+          "vanillaStructureSets",
+          "oracleCompared"
+        ]
+      },
+      {
+        "javaVersion": "1.21.3",
+        "packHash": "b1082b78eee2f29ebd88254fa38a82e37355fcfbe6accb78c3b36c1b742cf9aa",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.21.3",
+        "verifiedFeatures": [
+          "biomes",
+          "climate",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.21.4",
+        "packHash": "e919ca1de8e4b788e551e4b444d3bce6b2436b7ead78b43d445ca7d823e55457",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.21.4",
+        "verifiedFeatures": [
+          "upstreamWinterDrop"
+        ]
+      },
+      {
+        "javaVersion": "1.21.4",
+        "packHash": "7ead0507ccf068c1a93efcf537cdb47cd22c010aa0078ce14a4019a7c5e7ec26",
+        "presetId": "minecraft:large_biomes",
+        "profileId": "java-1.21.4-large-biomes",
+        "verifiedFeatures": [
+          "upstreamWinterDrop"
+        ]
+      },
+      {
+        "javaVersion": "1.21.5",
+        "packHash": "02982dbfcd1eded80936c13238d63233676dde34da643c7f09d280a2a35f1845",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.21.5",
+        "verifiedFeatures": [
+          "vanillaBiomeParameters",
+          "sampledDimensionBiomes",
+          "vanillaStructureSets",
+          "oracleCompared"
+        ]
+      },
+      {
+        "javaVersion": "1.21.6",
+        "packHash": "287d85a6aa105c1b60b977e7c89df5c8b17d4f74df34db3c6e6e0a06e21c0034",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.21.6",
+        "verifiedFeatures": [
+          "vanillaBiomeParameters",
+          "sampledDimensionBiomes",
+          "vanillaStructureSets",
+          "oracleCompared"
+        ]
+      },
+      {
+        "javaVersion": "1.21.7",
+        "packHash": "cc5912d4647da010e8708af965f546575ce475d31ef1b45200f77f6791f14dbd",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.21.7",
+        "verifiedFeatures": [
+          "vanillaBiomeParameters",
+          "sampledDimensionBiomes",
+          "vanillaStructureSets",
+          "oracleCompared"
+        ]
+      },
+      {
+        "javaVersion": "1.21.8",
+        "packHash": "699dcf81bdd79881a1b2a1f49f0e108bdcdaaedcf9ca398f5e0ea9fd3a3cc5bc",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.21.8",
+        "verifiedFeatures": [
+          "vanillaBiomeParameters",
+          "sampledDimensionBiomes",
+          "vanillaStructureSets",
+          "oracleCompared"
+        ]
+      },
+      {
+        "javaVersion": "1.21.9",
+        "packHash": "8f18789588ab8a9e29afcee1466c6394007888a33214b01938026153a1e76e8a",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.21.9",
+        "verifiedFeatures": [
+          "vanillaBiomeParameters",
+          "sampledDimensionBiomes",
+          "vanillaStructureSets",
+          "oracleCompared"
+        ]
+      },
+      {
+        "javaVersion": "1.4.7",
+        "packHash": "51f1a8f6bca20d6a1502fc24d3e60537bba206477754d9c812071bf459f3bbdd",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.4.7",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.6.4",
+        "packHash": "d848a86a62e73b000216299a053c5e5a3c810e16589a7dcce7888bb0ec56877f",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.6.4",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.7.10",
+        "packHash": "ef69107441f1bd8ba5a45edb9c948b86c86744444df367b7bfab0fb7a857c815",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.7.10",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.8.9",
+        "packHash": "6bc65f4be2a88d64b6fba07c374b1ae447b58f2ed61f99251a40de9a8565d8a4",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.8.9",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "1.9.4",
+        "packHash": "8d4fab37f09479b7290797bd5e3e68cf4df206ccb4b1efb5b5e9d9fda6aa7572",
+        "presetId": "minecraft:normal",
+        "profileId": "java-1.9.4",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      },
+      {
+        "javaVersion": "26.1",
+        "packHash": "4ec6dac057d5df47e6b5fe80dcb9ef274399f89963e47578a3273bf5a895a706",
+        "presetId": "minecraft:normal",
+        "profileId": "java-26.1",
+        "verifiedFeatures": [
+          "vanillaBiomeParameters",
+          "sampledDimensionBiomes",
+          "vanillaStructureSets",
+          "oracleCompared"
+        ]
+      },
+      {
+        "javaVersion": "26.1.1",
+        "packHash": "7b089d62ecd731d3acbbd482606779f63b967a0530eacacfcf45103fb099b451",
+        "presetId": "minecraft:normal",
+        "profileId": "java-26.1.1",
+        "verifiedFeatures": [
+          "vanillaBiomeParameters",
+          "sampledDimensionBiomes",
+          "vanillaStructureSets",
+          "oracleCompared"
+        ]
+      },
+      {
+        "javaVersion": "26.1.2",
+        "packHash": "b6f227030ea284477eb376ffd0dcc5ed1b54f460ea708f6cbba14bfb076e03b2",
+        "presetId": "minecraft:normal",
+        "profileId": "java-26.1.2",
+        "verifiedFeatures": [
+          "vanillaBiomeParameters",
+          "sampledDimensionBiomes",
+          "vanillaStructureSets",
+          "oracleCompared"
+        ]
+      },
+      {
+        "javaVersion": "b1.7.3",
+        "packHash": "eaebb0eaca01af87267fa19577009bc9c1363a83f8dbace386efb7af1f10a871",
+        "presetId": "minecraft:normal",
+        "profileId": "java-b1.7.3",
+        "verifiedFeatures": [
+          "biomes"
+        ]
+      },
+      {
+        "javaVersion": "b1.8.1",
+        "packHash": "ee9d66cd1292fbdbb49192ac08b0ac45e3474212d8bbf2265fdd3da3e6c336ed",
+        "presetId": "minecraft:normal",
+        "profileId": "java-b1.8.1",
+        "verifiedFeatures": [
+          "biomes",
+          "structurePlacement"
+        ]
+      }
+    ],
+    "schemas": {
+      "event": 1,
+      "filter": 1,
+      "tile": 1
+    },
+    "simdDetected": [
+      "sse2",
+      "avx2"
+    ],
+    "simdSelected": "avx2",
+    "upstreamSha": "e61f90580cbdd883214a8054670dacae655e59c0"
+  },
+  "profile": {
+    "biomes": [
+      {
+        "colorRgb": "#000070",
+        "id": "minecraft:ocean",
+        "index": 0
+      },
+      {
+        "colorRgb": "#8DB360",
+        "id": "minecraft:plains",
+        "index": 1
+      },
+      {
+        "colorRgb": "#FA9418",
+        "id": "minecraft:desert",
+        "index": 2
+      },
+      {
+        "colorRgb": "#606060",
+        "id": "minecraft:windswept_hills",
+        "index": 3
+      },
+      {
+        "colorRgb": "#056621",
+        "id": "minecraft:forest",
+        "index": 4
+      },
+      {
+        "colorRgb": "#0B6A5F",
+        "id": "minecraft:taiga",
+        "index": 5
+      },
+      {
+        "colorRgb": "#07F9B2",
+        "id": "minecraft:swamp",
+        "index": 6
+      },
+      {
+        "colorRgb": "#0000FF",
+        "id": "minecraft:river",
+        "index": 7
+      },
+      {
+        "colorRgb": "#572526",
+        "id": "minecraft:nether_wastes",
+        "index": 8
+      },
+      {
+        "colorRgb": "#8080FF",
+        "id": "minecraft:the_end",
+        "index": 9
+      },
+      {
+        "colorRgb": "#7070D6",
+        "id": "minecraft:frozen_ocean",
+        "index": 10
+      },
+      {
+        "colorRgb": "#A0A0FF",
+        "id": "minecraft:frozen_river",
+        "index": 11
+      },
+      {
+        "colorRgb": "#FFFFFF",
+        "id": "minecraft:snowy_plains",
+        "index": 12
+      },
+      {
+        "colorRgb": "#FF00FF",
+        "id": "minecraft:mushroom_fields",
+        "index": 14
+      },
+      {
+        "colorRgb": "#FADE55",
+        "id": "minecraft:beach",
+        "index": 16
+      },
+      {
+        "colorRgb": "#507B0A",
+        "id": "minecraft:jungle",
+        "index": 21
+      },
+      {
+        "colorRgb": "#60930F",
+        "id": "minecraft:sparse_jungle",
+        "index": 23
+      },
+      {
+        "colorRgb": "#000030",
+        "id": "minecraft:deep_ocean",
+        "index": 24
+      },
+      {
+        "colorRgb": "#A2A284",
+        "id": "minecraft:stony_shore",
+        "index": 25
+      },
+      {
+        "colorRgb": "#FAF0C0",
+        "id": "minecraft:snowy_beach",
+        "index": 26
+      },
+      {
+        "colorRgb": "#307444",
+        "id": "minecraft:birch_forest",
+        "index": 27
+      },
+      {
+        "colorRgb": "#40511A",
+        "id": "minecraft:dark_forest",
+        "index": 29
+      },
+      {
+        "colorRgb": "#31554A",
+        "id": "minecraft:snowy_taiga",
+        "index": 30
+      },
+      {
+        "colorRgb": "#596651",
+        "id": "minecraft:old_growth_pine_taiga",
+        "index": 32
+      },
+      {
+        "colorRgb": "#5B7352",
+        "id": "minecraft:windswept_forest",
+        "index": 34
+      },
+      {
+        "colorRgb": "#BDB25F",
+        "id": "minecraft:savanna",
+        "index": 35
+      },
+      {
+        "colorRgb": "#A79D64",
+        "id": "minecraft:savanna_plateau",
+        "index": 36
+      },
+      {
+        "colorRgb": "#D94515",
+        "id": "minecraft:badlands",
+        "index": 37
+      },
+      {
+        "colorRgb": "#B09765",
+        "id": "minecraft:wooded_badlands",
+        "index": 38
+      },
+      {
+        "colorRgb": "#4B4BAB",
+        "id": "minecraft:small_end_islands",
+        "index": 40
+      },
+      {
+        "colorRgb": "#C9C959",
+        "id": "minecraft:end_midlands",
+        "index": 41
+      },
+      {
+        "colorRgb": "#B5B536",
+        "id": "minecraft:end_highlands",
+        "index": 42
+      },
+      {
+        "colorRgb": "#7070CC",
+        "id": "minecraft:end_barrens",
+        "index": 43
+      },
+      {
+        "colorRgb": "#0000AC",
+        "id": "minecraft:warm_ocean",
+        "index": 44
+      },
+      {
+        "colorRgb": "#000090",
+        "id": "minecraft:lukewarm_ocean",
+        "index": 45
+      },
+      {
+        "colorRgb": "#202070",
+        "id": "minecraft:cold_ocean",
+        "index": 46
+      },
+      {
+        "colorRgb": "#000050",
+        "id": "minecraft:deep_warm_ocean",
+        "index": 47
+      },
+      {
+        "colorRgb": "#000040",
+        "id": "minecraft:deep_lukewarm_ocean",
+        "index": 48
+      },
+      {
+        "colorRgb": "#202038",
+        "id": "minecraft:deep_cold_ocean",
+        "index": 49
+      },
+      {
+        "colorRgb": "#404090",
+        "id": "minecraft:deep_frozen_ocean",
+        "index": 50
+      },
+      {
+        "colorRgb": "#B5DB88",
+        "id": "minecraft:sunflower_plains",
+        "index": 129
+      },
+      {
+        "colorRgb": "#888888",
+        "id": "minecraft:windswept_gravelly_hills",
+        "index": 131
+      },
+      {
+        "colorRgb": "#2D8E49",
+        "id": "minecraft:flower_forest",
+        "index": 132
+      },
+      {
+        "colorRgb": "#B4DCDC",
+        "id": "minecraft:ice_spikes",
+        "index": 140
+      },
+      {
+        "colorRgb": "#589C6C",
+        "id": "minecraft:old_growth_birch_forest",
+        "index": 155
+      },
+      {
+        "colorRgb": "#818E79",
+        "id": "minecraft:old_growth_spruce_taiga",
+        "index": 160
+      },
+      {
+        "colorRgb": "#E5DA87",
+        "id": "minecraft:windswept_savanna",
+        "index": 163
+      },
+      {
+        "colorRgb": "#FF6D3D",
+        "id": "minecraft:eroded_badlands",
+        "index": 165
+      },
+      {
+        "colorRgb": "#849500",
+        "id": "minecraft:bamboo_jungle",
+        "index": 168
+      },
+      {
+        "colorRgb": "#4D3A2E",
+        "id": "minecraft:soul_sand_valley",
+        "index": 170
+      },
+      {
+        "colorRgb": "#981A11",
+        "id": "minecraft:crimson_forest",
+        "index": 171
+      },
+      {
+        "colorRgb": "#49907B",
+        "id": "minecraft:warped_forest",
+        "index": 172
+      },
+      {
+        "colorRgb": "#645F63",
+        "id": "minecraft:basalt_deltas",
+        "index": 173
+      },
+      {
+        "colorRgb": "#4E3012",
+        "id": "minecraft:dripstone_caves",
+        "index": 174
+      },
+      {
+        "colorRgb": "#283C00",
+        "id": "minecraft:lush_caves",
+        "index": 175
+      },
+      {
+        "colorRgb": "#60A445",
+        "id": "minecraft:meadow",
+        "index": 177
+      },
+      {
+        "colorRgb": "#47726C",
+        "id": "minecraft:grove",
+        "index": 178
+      },
+      {
+        "colorRgb": "#C4C4C4",
+        "id": "minecraft:snowy_slopes",
+        "index": 179
+      },
+      {
+        "colorRgb": "#DCDCC8",
+        "id": "minecraft:jagged_peaks",
+        "index": 180
+      },
+      {
+        "colorRgb": "#B0B3CE",
+        "id": "minecraft:frozen_peaks",
+        "index": 181
+      },
+      {
+        "colorRgb": "#7B8F74",
+        "id": "minecraft:stony_peaks",
+        "index": 182
+      },
+      {
+        "colorRgb": "#031F29",
+        "id": "minecraft:deep_dark",
+        "index": 183
+      },
+      {
+        "colorRgb": "#2CCC8E",
+        "id": "minecraft:mangrove_swamp",
+        "index": 184
+      },
+      {
+        "colorRgb": "#FF91C8",
+        "id": "minecraft:cherry_grove",
+        "index": 185
+      },
+      {
+        "colorRgb": "#696D95",
+        "id": "minecraft:pale_garden",
+        "index": 186
+      }
+    ],
+    "dimensions": [
+      {
+        "id": "minecraft:the_nether",
+        "layers": [
+          {
+            "encoding": "u16",
+            "id": "biome.block",
+            "proof": "experimental",
+            "unit": "biomeIndex"
+          },
+          {
+            "encoding": "u16",
+            "id": "biome.quart",
+            "proof": "experimental",
+            "unit": "biomeIndex"
+          }
+        ],
+        "maxYExclusive": 256,
+        "minY": 0,
+        "spawnProof": null,
+        "structures": [
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:bastion_remnant",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:fortress",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:ruined_portal_nether",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "minecraft:overworld",
+        "layers": [
+          {
+            "encoding": "u16",
+            "id": "biome.block",
+            "proof": "experimental",
+            "unit": "biomeIndex"
+          },
+          {
+            "encoding": "u16",
+            "id": "biome.quart",
+            "proof": "experimental",
+            "unit": "biomeIndex"
+          },
+          {
+            "encoding": "i32",
+            "id": "climate.temperature",
+            "proof": "experimental",
+            "unit": "q10000"
+          },
+          {
+            "encoding": "i32",
+            "id": "climate.humidity",
+            "proof": "experimental",
+            "unit": "q10000"
+          },
+          {
+            "encoding": "i32",
+            "id": "climate.continentalness",
+            "proof": "experimental",
+            "unit": "q10000"
+          },
+          {
+            "encoding": "i32",
+            "id": "climate.erosion",
+            "proof": "experimental",
+            "unit": "q10000"
+          },
+          {
+            "encoding": "i32",
+            "id": "climate.depth",
+            "proof": "experimental",
+            "unit": "q10000"
+          },
+          {
+            "encoding": "i32",
+            "id": "climate.weirdness",
+            "proof": "experimental",
+            "unit": "q10000"
+          },
+          {
+            "encoding": "f32",
+            "id": "height.estimate",
+            "proof": "estimate",
+            "unit": "blocks"
+          }
+        ],
+        "maxYExclusive": 320,
+        "minY": -64,
+        "spawnProof": "estimate",
+        "structures": [
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:ancient_city",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          },
+          {
+            "anchorKind": "treasureAnchor",
+            "id": "minecraft:buried_treasure",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          },
+          {
+            "anchorKind": "veinPeak",
+            "id": "minecraft:copper_vein",
+            "proof": "estimate",
+            "stages": [
+              "candidate",
+              "biomeViable",
+              "terrainEstimate"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:desert_pyramid",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable",
+              "terrainEstimate"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:igloo",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:igloo_basement",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          },
+          {
+            "anchorKind": "veinPeak",
+            "id": "minecraft:iron_vein",
+            "proof": "estimate",
+            "stages": [
+              "candidate",
+              "biomeViable",
+              "terrainEstimate"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:jungle_pyramid",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable",
+              "terrainEstimate"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:mansion",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable",
+              "terrainEstimate"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:mineshaft",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:monument",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:ocean_ruin",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:pillager_outpost",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:ruined_portal",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:shipwreck",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          },
+          {
+            "anchorKind": "staircase",
+            "id": "minecraft:stronghold",
+            "proof": "experimental",
+            "stages": [
+              "biomeViable"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:swamp_hut",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:trail_ruins",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:trial_chambers",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:village",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "minecraft:the_end",
+        "layers": [
+          {
+            "encoding": "u16",
+            "id": "biome.block",
+            "proof": "experimental",
+            "unit": "biomeIndex"
+          },
+          {
+            "encoding": "u16",
+            "id": "biome.quart",
+            "proof": "experimental",
+            "unit": "biomeIndex"
+          },
+          {
+            "encoding": "f32",
+            "id": "height.estimate",
+            "proof": "estimate",
+            "unit": "blocks"
+          }
+        ],
+        "maxYExclusive": 256,
+        "minY": 0,
+        "spawnProof": null,
+        "structures": [
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:end_city",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable",
+              "terrainEstimate"
+            ]
+          },
+          {
+            "anchorKind": "chunkOrigin",
+            "id": "minecraft:end_city_ship",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable",
+              "terrainEstimate"
+            ]
+          },
+          {
+            "anchorKind": "featurePosition",
+            "id": "minecraft:end_gateway",
+            "proof": "experimental",
+            "stages": [
+              "candidate",
+              "biomeViable"
+            ]
+          }
+        ]
+      }
+    ],
+    "filterVersion": 1,
+    "javaVersion": "1.21.4",
+    "packHash": "e919ca1de8e4b788e551e4b444d3bce6b2436b7ead78b43d445ca7d823e55457",
+    "presetId": "minecraft:normal",
+    "profileId": "java-1.21.4",
+    "rulesHash": "7fe1466d545aff8ea9574e08a0bcc9ca541461ca0ac477c289c555dbdd9d075d"
+  },
+  "worldRequest": {
+    "profileId": "java-1.21.4",
+    "seed": "-9223372036854775808",
+    "dimension": "minecraft:overworld",
+    "requestId": "9cebd422-381c-47e4-aeca-8dc1b6214223"
+  },
+  "world": {
+    "dimension": "minecraft:overworld",
+    "profileId": "java-1.21.4",
+    "rulesHash": "7fe1466d545aff8ea9574e08a0bcc9ca541461ca0ac477c289c555dbdd9d075d",
+    "seed": "-9223372036854775808",
+    "worldId": "ea35019d-0d5a-48a7-98fb-3c1fdf656022"
+  },
+  "sampleRequest": {
+    "layers": [
+      "biome.block",
+      "biome.quart",
+      "climate.temperature",
+      "climate.humidity",
+      "climate.continentalness",
+      "climate.erosion",
+      "climate.depth",
+      "climate.weirdness",
+      "height.estimate"
+    ],
+    "points": [
+      {
+        "x": -1,
+        "y": -1,
+        "z": 0
+      },
+      {
+        "x": 0,
+        "y": 64,
+        "z": 0
+      }
+    ]
+  },
+  "samples": {
+    "rows": [
+      {
+        "values": {
+          "biome.block": 183,
+          "biome.quart": 183,
+          "climate.continentalness": 5699,
+          "climate.depth": 12180,
+          "climate.erosion": -4396,
+          "climate.humidity": -1438,
+          "climate.temperature": -1562,
+          "climate.weirdness": -5619,
+          "height.estimate": 156.1447296142578
+        },
+        "x": -1,
+        "y": -1,
+        "z": 0
+      },
+      {
+        "values": {
+          "biome.block": 174,
+          "biome.quart": 174,
+          "climate.continentalness": 5683,
+          "climate.depth": 6632,
+          "climate.erosion": -4383,
+          "climate.humidity": -1446,
+          "climate.temperature": -1574,
+          "climate.weirdness": -5441,
+          "height.estimate": 153.05262756347656
+        },
+        "x": 0,
+        "y": 64,
+        "z": 0
+      }
+    ],
+    "worldId": "ea35019d-0d5a-48a7-98fb-3c1fdf656022"
+  },
+  "structureQuery": {
+    "minX": -512,
+    "minZ": -512,
+    "maxX": 512,
+    "maxZ": 512,
+    "types": "minecraft:village",
+    "stage": "candidate",
+    "limit": 100
+  },
+  "structures": {
+    "items": [
+      {
+        "anchorKind": "chunkOrigin",
+        "dimension": "minecraft:overworld",
+        "key": "minecraft:overworld:minecraft:village:-432:16",
+        "proof": "experimental",
+        "stage": "candidate",
+        "type": "minecraft:village",
+        "x": -432,
+        "y": null,
+        "z": 16
+      },
+      {
+        "anchorKind": "chunkOrigin",
+        "dimension": "minecraft:overworld",
+        "key": "minecraft:overworld:minecraft:village:240:32",
+        "proof": "experimental",
+        "stage": "candidate",
+        "type": "minecraft:village",
+        "x": 240,
+        "y": null,
+        "z": 32
+      },
+      {
+        "anchorKind": "chunkOrigin",
+        "dimension": "minecraft:overworld",
+        "key": "minecraft:overworld:minecraft:village:304:-240",
+        "proof": "experimental",
+        "stage": "candidate",
+        "type": "minecraft:village",
+        "x": 304,
+        "y": null,
+        "z": -240
+      }
+    ],
+    "nextCursor": null
+  }
+}

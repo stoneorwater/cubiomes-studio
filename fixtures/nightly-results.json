@@ -1,0 +1,13 @@
+{
+  "engineBuild": "1.1.0-9768f6803979d019",
+  "counts": {
+    "sample_values": 19601568,
+    "independent_sample_points": 2100168,
+    "cbt1_pixels": 14680064,
+    "cbt1_responses": 224,
+    "structure_sets": 780,
+    "structure_records": 36354,
+    "spawns": 14,
+    "pale_boundary_points": 4
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "engineBuild": "1.1.0-9768f6803979d019",
+  "counts": {
+    "samplePoints": 3488,
+    "fullTiles": 218,
+    "structureSets": 1376,
+    "regionExports": 327,
+    "searchIntervals": 146,
+    "searchSeedDecisions": 1314,
+    "vanillaVeinSets": 34
+  },
+  "profiles": {
+    "1.0.0": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 7,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.10.2": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 25,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.11.2": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 27,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.12.2": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 27,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.12.2-large-biomes": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 27,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.13.2": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 38,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.14.4": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 40,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.15.2": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 40,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.16.1": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 46,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.16.5": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 46,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.16.5-large-biomes": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 46,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.17.1": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 48,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.18.2-large-biomes": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 46,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.19.4-large-biomes": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 48,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.2.5": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 7,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.20.1": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 50,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.20.4": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 50,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.20.6-large-biomes": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 50,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.21.1-large-biomes": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 52,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.21.10": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 52,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.21.11": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 52,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.21.4-large-biomes": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 52,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.21.5": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 52,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.21.6": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 52,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.21.7": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 52,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.21.8": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 52,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.21.9": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 52,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.4.7": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 13,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.6.4": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 13,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.7.10": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 13,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.8.9": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 15,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "1.9.4": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 25,
+      "regionExports": 9,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "26.1": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 52,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "26.1.1": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 52,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "26.1.2": {
+      "samplePoints": 96,
+      "fullTiles": 6,
+      "structureSets": 52,
+      "regionExports": 9,
+      "vanillaVeinSets": 2,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    },
+    "b1.7.3": {
+      "samplePoints": 64,
+      "fullTiles": 4,
+      "regionExports": 6,
+      "searchIntervals": 2,
+      "searchSeedDecisions": 18
+    },
+    "b1.8.1": {
+      "samplePoints": 64,
+      "fullTiles": 4,
+      "regionExports": 6,
+      "structureSets": 5,
+      "searchIntervals": 4,
+      "searchSeedDecisions": 36
+    }
+  }
+}

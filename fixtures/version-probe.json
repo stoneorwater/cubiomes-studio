@@ -1,0 +1,98 @@
+{
+  "1.20.1": {
+    "points": 243,
+    "comparedFields": 8,
+    "biomeMismatches": 0,
+    "depthOneUnitDifferences": 10,
+    "mappingsSha1": "0b4dba049482496c507b2387a73a913230ebbd76",
+    "rowsSha256": "47f0e1afcbf0a7fdd66dedec40b525ab7d79f10a494de04d88c57c021f18a782"
+  },
+  "1.20.4": {
+    "points": 243,
+    "comparedFields": 8,
+    "biomeMismatches": 0,
+    "depthOneUnitDifferences": 10,
+    "mappingsSha1": "c1cafe916dd8b58ed1fe0564fc8f786885224e62",
+    "rowsSha256": "47f0e1afcbf0a7fdd66dedec40b525ab7d79f10a494de04d88c57c021f18a782"
+  },
+  "1.21.5": {
+    "points": 243,
+    "comparedFields": 8,
+    "biomeMismatches": 0,
+    "depthOneUnitDifferences": 10,
+    "mappingsSha1": "f4812c1d66d0098a94616b19c21829e591d0af3a",
+    "rowsSha256": "f27318e20263973723a9e170472347f50c519ea01f32ef92fbe1c282ca65d789"
+  },
+  "1.21.6": {
+    "points": 243,
+    "comparedFields": 8,
+    "biomeMismatches": 0,
+    "depthOneUnitDifferences": 10,
+    "mappingsSha1": "94d453080a58875d3acc1a9a249809767c91ed40",
+    "rowsSha256": "f27318e20263973723a9e170472347f50c519ea01f32ef92fbe1c282ca65d789"
+  },
+  "1.21.7": {
+    "points": 243,
+    "comparedFields": 8,
+    "biomeMismatches": 0,
+    "depthOneUnitDifferences": 10,
+    "mappingsSha1": "eb1e1eb47cb740012fc82eacc394859463684132",
+    "rowsSha256": "f27318e20263973723a9e170472347f50c519ea01f32ef92fbe1c282ca65d789"
+  },
+  "1.21.8": {
+    "points": 243,
+    "comparedFields": 8,
+    "biomeMismatches": 0,
+    "depthOneUnitDifferences": 10,
+    "mappingsSha1": "eb1e1eb47cb740012fc82eacc394859463684132",
+    "rowsSha256": "f27318e20263973723a9e170472347f50c519ea01f32ef92fbe1c282ca65d789"
+  },
+  "1.21.9": {
+    "points": 243,
+    "comparedFields": 8,
+    "biomeMismatches": 0,
+    "depthOneUnitDifferences": 10,
+    "mappingsSha1": "587e016fe8a876cbc1cc98d73f9d0d79bfb32b2c",
+    "rowsSha256": "f27318e20263973723a9e170472347f50c519ea01f32ef92fbe1c282ca65d789"
+  },
+  "1.21.10": {
+    "points": 243,
+    "comparedFields": 8,
+    "biomeMismatches": 0,
+    "depthOneUnitDifferences": 10,
+    "mappingsSha1": "c5440743411a6fd7490fa18a4b6c5d8edf36d88b",
+    "rowsSha256": "f27318e20263973723a9e170472347f50c519ea01f32ef92fbe1c282ca65d789"
+  },
+  "1.21.11": {
+    "points": 243,
+    "comparedFields": 8,
+    "biomeMismatches": 0,
+    "depthOneUnitDifferences": 10,
+    "mappingsSha1": "5621e9253f05fd57872bbe7f8ddf5f9a7d525955",
+    "rowsSha256": "f27318e20263973723a9e170472347f50c519ea01f32ef92fbe1c282ca65d789"
+  },
+  "26.1": {
+    "points": 243,
+    "comparedFields": 8,
+    "biomeMismatches": 0,
+    "depthOneUnitDifferences": 10,
+    "mappingsSha1": null,
+    "rowsSha256": "f27318e20263973723a9e170472347f50c519ea01f32ef92fbe1c282ca65d789"
+  },
+  "26.1.1": {
+    "points": 243,
+    "comparedFields": 8,
+    "biomeMismatches": 0,
+    "depthOneUnitDifferences": 10,
+    "mappingsSha1": null,
+    "rowsSha256": "f27318e20263973723a9e170472347f50c519ea01f32ef92fbe1c282ca65d789"
+  },
+  "26.1.2": {
+    "points": 243,
+    "comparedFields": 8,
+    "biomeMismatches": 0,
+    "depthOneUnitDifferences": 10,
+    "mappingsSha1": null,
+    "rowsSha256": "f27318e20263973723a9e170472347f50c519ea01f32ef92fbe1c282ca65d789"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "profileId": "java-26.2",
+  "javaVersion": "26.2",
+  "presetId": "minecraft:normal",
+  "enabled": false,
+  "proof": "unverified",
+  "verifiedFeatures": [],
+  "officialServerSha1": "823e2250d24b3ddac457a60c92a6a941943fcd6a",
+  "metadataUrl": "https://piston-meta.mojang.com/v1/packages/014ad484f47f238930708435310d64482631a969/26.2.json",
+  "knownDifferences": [
+    "minecraft:sulfur_caves"
+  ],
+  "audit": "fixtures/version-audit.json"
+}

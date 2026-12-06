@@ -1,0 +1,24 @@
+{
+  "kind": "match",
+  "profileId": "java-1.21.4",
+  "rulesHash": "7fe1466d545aff8ea9574e08a0bcc9ca541461ca0ac477c289c555dbdd9d075d",
+  "seed": "-9223372036854775808",
+  "seq": "1",
+  "witnesses": [
+    {
+      "dimension": "minecraft:overworld",
+      "leafId": "b",
+      "points": [
+        {
+          "x": -1,
+          "y": 64,
+          "z": 16
+        }
+      ],
+      "proof": "experimental",
+      "reason": null,
+      "stage": null,
+      "structures": []
+    }
+  ]
+}

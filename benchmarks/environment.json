@@ -1,0 +1,24 @@
+{
+  "winget": "v1.30.310",
+  "git": "git version 2.56.1.windows.1",
+  "node": "v26.14.0",
+  "npm": "11.21.3",
+  "rustup": "rustup 1.29.3 (edbc831ce 2026-11-02)",
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)\nbinary: rustc\ncommit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf\ncommit-date: 2026-11-25\nhost: x86_64-pc-windows-gnu\nrelease: 1.100.1\nLLVM version: 23.1.5",
+  "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+  "gcc": "gcc (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0",
+  "gxx": "g++ (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0",
+  "cTarget": "x86_64-w64-mingw32",
+  "python": "3.14.10",
+  "os": "Windows-11-10.0.26340-SP0",
+  "cpu": "Intel(R) Core(TM) Ultra 7 270K Plus",
+  "logicalCpus": 24,
+  "osVisibleMemoryKiB": 32999736,
+  "upstreamCommit": "e61f90580cbdd883214a8054670dacae655e59c0",
+  "upstreamTree": "19f67890123453bd5cba0f25b9fd4b0446036d74",
+  "sha256": {
+    "backend/target/release/cubiomes-server.exe": "f618f8d2327385a4fc05237c96c51f1125cca082d8e091d62051d15093a7e3f3",
+    "oracle/oracle.exe": "9f1bf6878528d3d69101ba359d7afdaa5f9f4c7e827637bee023421c2feb8836",
+    "backend/Cargo.lock": "4d557c72025fef2abe1ce05625d91b5531ca2a70957d9f57c4fcad5f63b3cc1c"
+  }
+}

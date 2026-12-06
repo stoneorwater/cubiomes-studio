@@ -1,0 +1,21 @@
+{
+  "engineBuild": "1.1.0-9768f6803979d019",
+  "counts": {
+    "contract_assertions": 896,
+    "huts_pause_ms": 4.57,
+    "huts_pause_idle_cpu_ms": 0.0,
+    "huts_cancel_ms": 4.92,
+    "huts_cancel_idle_cpu_ms": 0.0,
+    "rings_pause_ms": 20.52,
+    "rings_pause_idle_cpu_ms": 0.0,
+    "rings_cancel_ms": 20.95,
+    "rings_cancel_idle_cpu_ms": 0.0,
+    "queued_cancel_ms": 4.23,
+    "optimized_vs_naive_intervals": 119,
+    "seeds_per_search_path": 21150,
+    "match_or_unknown_records": 2220,
+    "oracle_search_seeds": 192,
+    "crash_recovery_seeds": 16000,
+    "event_retention": 4096
+  }
+}

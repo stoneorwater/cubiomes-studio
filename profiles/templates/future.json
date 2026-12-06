@@ -1,0 +1,18 @@
+{
+  "profileId": "java-26.x-example",
+  "javaVersion": "26.x",
+  "presetId": "minecraft:normal",
+  "adapter": null,
+  "status": "awaiting-adapter-and-fixtures",
+  "packs": [
+    "minecraft:vanilla"
+  ],
+  "requiredRegistries": [
+    "worldgen/biome",
+    "worldgen/multi_noise_biome_source_parameter_list",
+    "worldgen/noise_settings",
+    "worldgen/density_function",
+    "worldgen/structure_set"
+  ],
+  "verifiedFeatures": []
+}
