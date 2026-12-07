@@ -15,7 +15,7 @@
 
 ## 界面预览
 
-| 主世界立体浮雕、手绘图标与千万级四联寻种 | 末地外岛（160 FPS · 折跃门 & 含船鞘翅标识） |
+| 主世界立体浮雕与千万级四联寻种 | 末地外岛（折跃门 & 含船鞘翅标识） |
 | :---: | :---: |
 | ![Overworld Shaded Relief & Seed Finder](docs/screenshots/overworld-relief-finder.png) | ![The End Outer Islands, Gateways & End Ships](docs/screenshots/end-ships-gateways.png) |
 
